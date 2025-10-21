@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capitolo 1: Overview di HTML - Appunti Corso HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylecap.css">
+</head>
+<body>
+    <header>
+        <h1>Capitolo 1: Overview di HTML</h1>
+        <p>Introduzione a HTML, struttura base, elementi e tag fondamentali</p>
+        <a href="index.html" class="back-link">← Torna alla Home</a>
+    </header>
+    
+    <div class="container">
+        <div class="chapter-content">
+            <!-- Cos'è HTML -->
+            <section class="concept-section">
+                <h2>Cos'è HTML</h2>
+                <div class="definition">
+                    <p><strong>HTML = HyperText Markup Language</strong></p>
+                    <ul>
+                        <li><strong>HyperText</strong>: testo con link che collegano documenti</li>
+                        <li><strong>Markup</strong>: tag che definiscono struttura e significato</li>
+                        <li><strong>Language</strong>: linguaggio standardizzato per il web</li>
+                    </ul>
+                </div>
+                
+                <div class="code-example">
+                    <h3>Esempio Pratico:</h3>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Il Mio Sito&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Benvenuto&lt;/h1&gt;
+    &lt;p&gt;Questo è un &lt;a href="pagina2.html"&gt;link&lt;/a&gt;.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    <p class="explanation">In questo esempio: <code>&lt;a&gt;</code> crea un hypertext link, mentre <code>&lt;h1&gt;</code> e <code>&lt;p&gt;</code> sono markup per strutturare il contenuto.</p>
+                </div>
+            </section>
+
+            <!-- Character Encoding -->
+            <section class="concept-section">
+                <h2>Character Encoding</h2>
+                <div class="encoding-examples">
+                    <div class="example-item">
+                        <h3>ASCII (Limitato)</h3>
+                        <pre><code>&lt;meta charset="ASCII"&gt;
+&lt;p&gt;Hello World!&lt;/p&gt;  &lt;!-- Solo caratteri inglesi base --&gt;</code></pre>
+                    </div>
+                    
+                    <div class="example-item">
+                        <h3>UTF-8 (Raccomandato)</h3>
+                        <pre><code>&lt;meta charset="UTF-8"&gt;
+&lt;p&gt;Ciao Mondo! 你好世界! 🌍&lt;/p&gt;  &lt;!-- Supporta tutte le lingue --&gt;</code></pre>
+                    </div>
+                </div>
+                <p class="explanation"><strong>UTF-8 è essenziale</strong> per supportare caratteri speciali, emoji e lingue non latine.</p>
+            </section>
+
+            <!-- Tags vs Elements -->
+            <section class="concept-section">
+                <h2>Tags vs Elements</h2>
+                <div class="comparison-examples">
+                    <div class="example-item">
+                        <h3>Tag (I marcatori)</h3>
+                        <pre><code>&lt;p&gt;  &lt;!-- Tag di apertura --&gt;
+&lt;/p&gt; &lt;!-- Tag di chiusura --&gt;</code></pre>
+                    </div>
+                    
+                    <div class="example-item">
+                        <h3>Element (Il contenuto completo)</h3>
+                        <pre><code>&lt;p&gt;Questo è un paragrafo&lt;/p&gt;</code></pre>
+                        <p class="explanation">L'elemento include: tag di apertura + contenuto + tag di chiusura</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Elementi Block vs Inline -->
+            <section class="concept-section">
+                <h2>Elementi Block-Level vs Inline</h2>
+                
+                <div class="code-example">
+                    <h3>Esempio Visivo:</h3>
+                    <pre><code>&lt;!-- BLOCK: iniziano su nuova linea --&gt;
+&lt;h1&gt;Titolo&lt;/h1&gt;
+&lt;p&gt;Paragrafo che occupa tutta la larghezza&lt;/p&gt;
+&lt;div&gt;Contenitore block&lt;/div&gt;
+
+&lt;!-- INLINE: rimangono nella stessa linea --&gt;
+&lt;p&gt;Questo è &lt;strong&gt;importante&lt;/strong&gt; e 
+&lt;a href="#"&gt;questo è un link&lt;/a&gt; nella stessa riga.&lt;/p&gt;</code></pre>
+                </div>
+
+                <div class="practical-example">
+                    <h3>Come si comportano:</h3>
+                    <div class="visual-demo">
+                        <div class="block-demo">[BLOCK] Titolo</div>
+                        <div class="block-demo">[BLOCK] Paragrafo intero che occupa tutto lo spazio disponibile</div>
+                        <div class="inline-demo">[INLINE] testo</div>
+                        <div class="inline-demo">[INLINE] link</div>
+                        <div class="inline-demo">[INLINE] immagine</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Commenti -->
+            <section class="concept-section">
+                <h2>Commenti HTML</h2>
+                
+                <div class="code-example">
+                    <h3>Esempi di Utilizzo:</h3>
+                    <pre><code>&lt;!-- Questo è un commento, non viene visualizzato --&gt;
+
+&lt;!-- 
+    Commento multi-linea
+    utile per spiegazioni lunghe
+--&gt;
+
+&lt;div class="header"&gt;
+    &lt;!-- &lt;h1&gt;Titolo vecchio&lt;/h1&gt; --&gt;
+    &lt;h1&gt;Nuovo titolo&lt;/h1&gt;  &lt;!-- Titolo aggiornato --&gt;
+&lt;/div&gt;
+
+&lt;!-- TODO: Aggiungere sezione contatti --&gt;</code></pre>
+                </div>
+                
+                <p class="explanation">I commenti sono fondamentali per: documentare il codice, debug temporaneo, lasciare note per sviluppatori.</p>
+            </section>
+
+            <!-- Attributi -->
+            <section class="concept-section">
+                <h2>Attributi HTML</h2>
+                
+                <div class="attributes-examples">
+                    <div class="example-item">
+                        <h3>Attributi Globali (per tutti gli elementi)</h3>
+                        <pre><code>&lt;div id="unico" class="box highlight" style="color: blue;"&gt;
+    Contenuto con attributi globali
+&lt;/div&gt;
+
+&lt;p title="Tooltip che appare al hover"&gt;
+    Passa il mouse qui
+&lt;/p&gt;</code></pre>
+                    </div>
+                    
+                    <div class="example-item">
+                        <h3>Attributi Specifici (solo per certi elementi)</h3>
+                        <pre><code>&lt;!-- Solo per &lt;a&gt; --&gt;
+&lt;a href="https://example.com" target="_blank"&gt;Link&lt;/a&gt;
+
+&lt;!-- Solo per &lt;img&gt; --&gt;
+&lt;img src="foto.jpg" alt="Descrizione immagine" width="300"&gt;
+
+&lt;!-- Solo per &lt;input&gt; --&gt;
+&lt;input type="email" placeholder="Inserisci email" required&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Struttura Head e Body -->
+            <section class="concept-section">
+                <h2>Struttura: Head vs Body</h2>
+                
+                <div class="structure-comparison">
+                    <div class="example-item">
+                        <h3>Head (Nascosto - Metadati)</h3>
+                        <pre><code>&lt;head&gt;
+    &lt;title&gt;Il Mio Sito Web&lt;/title&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="description" 
+          content="Sito di apprendimento HTML"&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+    &lt;script src="script.js"&gt;&lt;/script&gt;
+&lt;/head&gt;</code></pre>
+                        <p class="explanation">Il contenuto di &lt;head&gt; non è visibile nella pagina, ma è fondamentale per browser e motori di ricerca.</p>
+                    </div>
+                    
+                    <div class="example-item">
+                        <h3>Body (Visibile - Contenuto)</h3>
+                        <pre><code>&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Il Mio Blog&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;a href="#home"&gt;Home&lt;/a&gt;
+            &lt;a href="#about"&gt;About&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+    
+    &lt;main&gt;
+        &lt;article&gt;
+            &lt;h2&gt;Titolo Articolo&lt;/h2&gt;
+            &lt;p&gt;Contenuto dell'articolo...&lt;/p&gt;
+            &lt;img src="immagine.jpg" alt="Descrizione"&gt;
+        &lt;/article&gt;
+    &lt;/main&gt;
+&lt;/body&gt;</code></pre>
+                        <p class="explanation">Tutto ciò che sta in &lt;body&gt; è ciò che l'utente finale vede e con cui interagisce.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HTML, CSS, JavaScript -->
+            <section class="concept-section">
+                <h2>HTML + CSS + JavaScript</h2>
+                
+                <div class="code-example">
+                    <h3>Esempio Integrato:</h3>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Esempio Integrato&lt;/title&gt;
+    &lt;style&gt;
+        /* CSS - PRESENTAZIONE */
+        .pulsante {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- HTML - STRUTTURA --&gt;
+    &lt;button class="pulsante" onclick="cambiaTesto()"&gt;
+        Cliccami
+    &lt;/button&gt;
+    &lt;p id="messaggio"&gt;Benvenuto!&lt;/p&gt;
+
+    &lt;script&gt;
+        // JAVASCRIPT - COMPORTAMENTO
+        function cambiaTesto() {
+            document.getElementById('messaggio')
+                .textContent = 'Hai cliccato il pulsante!';
+        }
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+                
+                <div class="role-explanation">
+                    <div class="role-item">
+                        <h4>HTML = Scheletro</h4>
+                        <p>Definisce la struttura e il contenuto</p>
+                    </div>
+                    <div class="role-item">
+                        <h4>CSS = Aspetto</h4>
+                        <p>Controlla colori, layout, design</p>
+                    </div>
+                    <div class="role-item">
+                        <h4>JavaScript = Movimento</h4>
+                        <p>Aggiunge interattività e dinamismo</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DOM -->
+            <section class="concept-section">
+                <h2>DOM (Document Object Model)</h2>
+                
+                <div class="code-example">
+                    <h3>Come JavaScript manipola il DOM:</h3>
+                    <pre><code>&lt;!-- HTML originale --&gt;
+&lt;div id="container"&gt;
+    &lt;p id="testo"&gt;Testo originale&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;script&gt;
+    // JavaScript che manipola il DOM
+    const elemento = document.getElementById('testo');
+    elemento.textContent = 'Testo modificato!';
+    elemento.style.color = 'red';
+    
+    // Aggiungere nuovo elemento
+    const nuovoP = document.createElement('p');
+    nuovoP.textContent = 'Nuovo paragrafo aggiunto!';
+    document.getElementById('container').appendChild(nuovoP);
+&lt;/script&gt;</code></pre>
+                </div>
+                
+                <div class="dom-explanation">
+                    <h3>Il DOM come Albero:</h3>
+                    <div class="tree-structure">
+                        <div class="tree-node">document (radice)</div>
+                        <div class="tree-children">
+                            <div class="tree-node">html</div>
+                            <div class="tree-children">
+                                <div class="tree-node">head</div>
+                                <div class="tree-node">body</div>
+                                <div class="tree-children">
+                                    <div class="tree-node">div#container</div>
+                                    <div class="tree-children">
+                                        <div class="tree-node">p#testo</div>
+                                        <div class="tree-node">"Testo originale"</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>Appunti Corso HTML - Capitolo 1: Overview di HTML</p>
+    </footer>
+</body>
+</html>

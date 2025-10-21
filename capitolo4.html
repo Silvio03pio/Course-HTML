@@ -1,0 +1,1583 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capitolo 4: Enhancing Web Presentation - Appunti Corso HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylecap.css">
+</head>
+<body>
+    <header>
+        <h1>Capitolo 4: Enhancing Web Presentation</h1>
+        <p>Stili base con HTML - Inline styling e internal stylesheet</p>
+        <a href="index.html" class="back-link">← Torna alla Home</a>
+    </header>
+    
+    <div class="container">
+        <div class="chapter-content">
+            <!-- Introduction -->
+            <section class="concept-section">
+                <h2>Styling con HTML - Le Basi</h2>
+                
+                <div class="definition">
+                    <p>In questo capitolo vedremo come applicare stili base direttamente nel documento HTML. Anche se il CSS è lo standard per lo styling, conoscere questi metodi è fondamentale per situazioni specifiche e per comprendere le basi dello styling web.</p>
+                </div>
+
+                <div class="styling-methods-overview">
+                    <div class="method-card">
+                        <h3>🎯 Inline Styling</h3>
+                        <p>Stili applicati direttamente agli elementi con l'attributo <code>style</code></p>
+                        <code>&lt;p style="color: red;"&gt;</code>
+                    </div>
+                    <div class="method-card">
+                        <h3>📝 Internal Stylesheet</h3>
+                        <p>Stili definiti nell'head con il tag <code>&lt;style&gt;</code></p>
+                        <code>&lt;style&gt;p { color: red; }&lt;/style&gt;</code>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Inline Styling -->
+            <section class="concept-section">
+                <h2>Inline Styling con l'Attributo style</h2>
+                
+                <div class="definition">
+                    <p>L'inline styling permette di applicare stili CSS direttamente agli elementi HTML usando l'attributo <code>style</code>. È utile per modifiche rapide e specifiche.</p>
+                </div>
+
+                <div class="code-example">
+                    <h3>Sintassi Base</h3>
+                    <pre><code>&lt;!-- Sintassi: --&gt;
+&lt;elemento style="proprietà: valore;"&gt;
+
+&lt;!-- Esempi pratici: --&gt;
+&lt;p style="color: blue;"&gt;Testo blu&lt;/p&gt;
+
+&lt;div style="background-color: yellow; padding: 20px;"&gt;
+    Div con sfondo giallo
+&lt;/div&gt;
+
+&lt;h1 style="font-size: 32px; text-align: center;"&gt;
+    Titolo Centrato
+&lt;/h1&gt;
+
+&lt;button style="background: green; color: white; border: none; padding: 10px 20px;"&gt;
+    Bottone Verde
+&lt;/button&gt;</code></pre>
+                    
+                    <div class="live-demo">
+                        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 20px; background: white;">
+                            <p style="color: blue;">Testo blu</p>
+                            <div style="background-color: yellow; padding: 20px; margin: 10px 0; border-radius: 4px;">
+                                Div con sfondo giallo
+                            </div>
+                            <h4 style="font-size: 24px; text-align: center; color: #2c3e50;">
+                                Titolo Centrato
+                            </h4>
+                            <button style="background: green; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer;">
+                                Bottone Verde
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>Multipli Stili Inline</h3>
+                    <pre><code>&lt;!-- Multipli stili separati da punto e virgola --&gt;
+&lt;p style="
+    color: white;
+    background-color: #2c3e50;
+    padding: 15px;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+"&gt;
+    Paragrafo con styling completo
+&lt;/p&gt;
+
+&lt;div style="
+    border: 2px solid #e74c3c;
+    margin: 20px 0;
+    padding: 25px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+"&gt;
+    Container con gradient e bordo
+&lt;/div&gt;</code></pre>
+                    
+                    <div class="live-demo">
+                        <p style="
+                            color: white;
+                            background-color: #2c3e50;
+                            padding: 15px;
+                            border-radius: 8px;
+                            font-family: Arial, sans-serif;
+                            font-size: 16px;
+                            line-height: 1.5;
+                            margin: 10px 0;
+                        ">
+                            Paragrafo con styling completo
+                        </p>
+                        
+                        <div style="
+                            border: 2px solid #e74c3c;
+                            margin: 20px 0;
+                            padding: 25px;
+                            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                            color: white;
+                            text-align: center;
+                            border-radius: 8px;
+                        ">
+                            Container con gradient e bordo
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pros-cons">
+                    <div class="pros">
+                        <h4>✅ Vantaggi Inline Styling</h4>
+                        <ul>
+                            <li><strong>Immediato</strong> - Vedi i cambiamenti istantaneamente</li>
+                            <li><strong>Specifico</strong> - Agisce solo sull'elemento specifico</li>
+                            <li><strong>Ottimo per testing</strong> - Per provare stili rapidamente</li>
+                            <li><strong>Alta priorità</strong> - Sovrascrive altri stili CSS</li>
+                        </ul>
+                    </div>
+                    <div class="cons">
+                        <h4>❌ Svantaggi Inline Styling</h4>
+                        <ul>
+                            <li><strong>Difficile mantenimento</strong> - Stili sparsi nel codice</li>
+                            <li><strong>Ripetizione codice</strong> - Duplicazione per elementi simili</li>
+                            <li><strong>Misto contenuto/presentazione</strong> - Cattiva separazione</li>
+                            <li><strong>Poco scalabile</strong> - Non adatto per progetti grandi</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Internal Stylesheet -->
+            <section class="concept-section">
+                <h2>Internal Stylesheet con &lt;style&gt;</h2>
+                
+                <div class="definition">
+                    <p>L'internal stylesheet permette di definire stili CSS all'interno del documento HTML usando il tag <code>&lt;style&gt;</code> nell'head. È più organizzato dell'inline styling.</p>
+                </div>
+
+                <div class="code-example">
+                    <h3>Struttura Base</h3>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Il Mio Sito&lt;/title&gt;
+    
+    &lt;!-- Internal Stylesheet --&gt;
+    &lt;style&gt;
+        /* Stili per tutti i paragrafi */
+        p {
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        /* Stili per gli heading */
+        h1, h2, h3 {
+            color: #2c3e50;
+            font-family: Arial, sans-serif;
+        }
+        
+        /* Stili per classi personalizzate */
+        .box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+        }
+        
+        .btn {
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Titolo Principale&lt;/h1&gt;
+    &lt;div class="box"&gt;
+        &lt;p&gt;Contenuto in una box stilizzata&lt;/p&gt;
+        &lt;button class="btn"&gt;Cliccami&lt;/button&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+
+                <div class="code-example">
+                    <h3>Selettori CSS nell'Internal Stylesheet</h3>
+                    <pre><code>&lt;style&gt;
+    /* Selettore per tag */
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f5f5f5;
+        margin: 0;
+        padding: 20px;
+    }
+    
+    /* Selettore per classe */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    /* Selettore per ID */
+    #header {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 40px;
+        text-align: center;
+        border-radius: 8px;
+    }
+    
+    /* Selettore multiplo */
+    h1, h2, h3 {
+        margin-top: 0;
+        font-weight: 600;
+    }
+    
+    /* Pseudo-classi */
+    a:hover {
+        color: #e74c3c;
+        text-decoration: none;
+    }
+    
+    .btn:hover {
+        background: #2980b9;
+        transform: translateY(-2px);
+        transition: all 0.3s ease;
+    }
+&lt;/style&gt;</code></pre>
+                    
+                    <div class="live-demo">
+                        <div style="
+                            max-width: 600px;
+                            margin: 0 auto;
+                            background: white;
+                            padding: 30px;
+                            border-radius: 10px;
+                            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                        ">
+                            <div style="
+                                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                                color: white;
+                                padding: 40px;
+                                text-align: center;
+                                border-radius: 8px;
+                                margin-bottom: 20px;
+                            ">
+                                <h2 style="margin: 0; font-weight: 600;">Header Stilizzato</h2>
+                            </div>
+                            
+                            <p style="color: #333; line-height: 1.6; margin-bottom: 15px;">
+                                Questo è un paragrafo con stili applicati tramite internal stylesheet.
+                            </p>
+                            
+                            <button style="
+                                background: #3498db;
+                                color: white;
+                                padding: 10px 20px;
+                                border: none;
+                                border-radius: 4px;
+                                cursor: pointer;
+                                font-size: 16px;
+                            ">
+                                Bottone Stilizzato
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pros-cons">
+                    <div class="pros">
+                        <h4>✅ Vantaggi Internal Stylesheet</h4>
+                        <ul>
+                            <li><strong>Organizzato</strong> - Tutti gli stili in un posto</li>
+                            <li><strong>Riutilizzabile</strong> - Applica stili a multiple elementi</li>
+                            <li><strong>Mantenibile</strong> - Facile modificare stili centralmente</li>
+                            <li><strong>Separazione</strong> - Contenuto e stili separati</li>
+                        </ul>
+                    </div>
+                    <div class="cons">
+                        <h4>❌ Svantaggi Internal Stylesheet</h4>
+                        <ul>
+                            <li><strong>Solo per una pagina</strong> - Non condivisibile tra pagine</li>
+                            <li><strong>Caricamento pagina</strong> - Aumenta dimensione HTML</li>
+                            <li><strong>Limitato</strong> - Per progetti multi-pagina non ideale</li>
+                            <li><strong>Cache</strong> - Non cached separatamente dal browser</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- When to Use Each Method -->
+            <section class="concept-section">
+                <h2>Quando Usare Ogni Metodo</h2>
+                
+                <div class="definition">
+                    <p>La scelta tra inline styling e internal stylesheet dipende dalle specifiche esigenze del progetto. Ecco una guida pratica.</p>
+                </div>
+
+                <div class="usage-guide">
+                    <div class="usage-item">
+                        <h3>🎯 Usa Inline Styling per:</h3>
+                        <ul>
+                            <li><strong>Testing rapido</strong> - Provare stili velocemente</li>
+                            <li><strong>Stili unici</strong> - Elementi che non si ripetono</li>
+                            <li><strong>Override temporanei</strong> - Sovrascrivere stili esistenti</li>
+                            <li><strong>Email HTML</strong> - Per compatibilità client email</li>
+                            <li><strong>JavaScript dinamico</strong> - Stili che cambiano via JS</li>
+                        </ul>
+                        
+                        <div class="code-example small">
+                            <pre><code>&lt;!-- Override temporaneo --&gt;
+&lt;div style="color: red !important;"&gt;
+    Testo rosso (override)
+&lt;/div&gt;
+
+&lt;!-- Stile dinamico con JS --&gt;
+&lt;div id="element" style="opacity: 0.5;"&gt;
+    Elemento con opacità
+&lt;/div&gt;
+&lt;script&gt;
+    document.getElementById('element').style.opacity = '1';
+&lt;/script&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="usage-item">
+                        <h3>📝 Usa Internal Stylesheet per:</h3>
+                        <ul>
+                            <li><strong>Pagine singole</strong> - Siti one-page o landing page</li>
+                            <li><strong>Prototipi</strong> - Sviluppo rapido e testing</li>
+                            <li><strong>Progetti piccoli</strong> - Siti con poche pagine</li>
+                            <li><strong>Stili specifici pagina</strong> - Stili unici per una pagina</li>
+                            <li><strong>Learning</strong> - Per imparare CSS in contesto HTML</li>
+                        </ul>
+                        
+                        <div class="code-example small">
+                            <pre><code>&lt;!-- Per pagine specifiche --&gt;
+&lt;style&gt;
+    /* Stili solo per questa pagina */
+    .page-specific {
+        /* stili unici */
+    }
+    
+    /* Override stili globali */
+    .special-layout {
+        max-width: 800px;
+    }
+&lt;/style&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example warning">
+                    <h3>⚠️ Best Practices e Cose da Evitare</h3>
+                    <pre><code>&lt;!-- ❌ DA EVITARE --&gt;
+&lt;!-- Troppi stili inline --&gt;
+&lt;div style="color: red; font-size: 16px; margin: 10px; padding: 15px; background: blue; border: 1px solid black;"&gt;
+    Elemento sovrastilizzato
+&lt;/div&gt;
+
+&lt;!-- Stili inline ripetuti --&gt;
+&lt;p style="color: blue;"&gt;Paragrafo 1&lt;/p&gt;
+&lt;p style="color: blue;"&gt;Paragrafo 2&lt;/p&gt;
+&lt;p style="color: blue;"&gt;Paragrafo 3&lt;/p&gt;
+
+&lt;!-- Internal stylesheet troppo grande --&gt;
+&lt;style&gt;
+    /* Centinaia di righe di CSS... */
+    /* Difficile da mantenere */
+&lt;/style&gt;
+
+&lt;!-- ✅ BUONE PRATICHE --&gt;
+&lt;!-- Stili inline solo quando necessario --&gt;
+&lt;div style="margin-top: 20px;"&gt;Spaziatura specifica&lt;/div&gt;
+
+&lt;!-- Internal stylesheet organizzato --&gt;
+&lt;style&gt;
+    /* Reset e base */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    /* Layout */
+    .container { max-width: 1200px; margin: 0 auto; }
+    
+    /* Componenti */
+    .btn { padding: 10px 20px; border: none; border-radius: 4px; }
+    
+    /* Stili specifici pagina */
+    .homepage-hero { background: #f8f9fa; padding: 60px 0; }
+&lt;/style&gt;</code></pre>
+                </div>
+            </section>
+
+            <!-- Practical Examples -->
+            <section class="concept-section">
+                <h2>Esempi Pratici Completamente in HTML</h2>
+                
+                <div class="definition">
+                    <p>Vediamo alcuni esempi reali di come usare inline styling e internal stylesheet per creare componenti comuni.</p>
+                </div>
+
+                <!-- Card Component -->
+                <div class="code-example">
+                    <h3>Card Component con Internal Stylesheet</h3>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;style&gt;
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            padding: 24px;
+            margin: 16px;
+            max-width: 320px;
+            border: 1px solid #e1e5e9;
+        }
+        
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #1a202c;
+            margin-bottom: 12px;
+        }
+        
+        .card-content {
+            color: #4a5568;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+        
+        .card-button {
+            background: #4299e1;
+            color: white;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.875rem;
+        }
+        
+        .card-button:hover {
+            background: #3182ce;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="card"&gt;
+        &lt;h3 class="card-title"&gt;Feature Card&lt;/h3&gt;
+        &lt;p class="card-content"&gt;
+            This is a simple card component built with internal CSS. 
+            Perfect for product features or service highlights.
+        &lt;/p&gt;
+        &lt;button class="card-button"&gt;Learn More&lt;/button&gt;
+    &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    
+                    <div class="live-demo">
+                        <div style="
+                            background: white;
+                            border-radius: 12px;
+                            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+                            padding: 24px;
+                            margin: 16px;
+                            max-width: 320px;
+                            border: 1px solid #e1e5e9;
+                            font-family: Arial, sans-serif;
+                        ">
+                            <h4 style="
+                                font-size: 1.25rem;
+                                font-weight: 600;
+                                color: #1a202c;
+                                margin-bottom: 12px;
+                                margin-top: 0;
+                            ">Feature Card</h4>
+                            <p style="
+                                color: #4a5568;
+                                line-height: 1.6;
+                                margin-bottom: 16px;
+                            ">
+                                This is a simple card component built with internal CSS. 
+                                Perfect for product features or service highlights.
+                            </p>
+                            <button style="
+                                background: #4299e1;
+                                color: white;
+                                padding: 8px 16px;
+                                border: none;
+                                border-radius: 6px;
+                                cursor: pointer;
+                                font-size: 0.875rem;
+                            ">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Bar -->
+                <div class="code-example">
+                    <h3>Navigation Bar con Inline Styling</h3>
+                    <pre><code>&lt;!-- Navigation bar completamente inline --&gt;
+&lt;nav style="
+    background: #2c3e50;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+"&gt;
+    &lt;div style="
+        color: white;
+        font-size: 1.5rem;
+        font-weight: bold;
+    "&gt;
+        MyLogo
+    &lt;/div&gt;
+    
+    &lt;div style="display: flex; gap: 20px;"&gt;
+        &lt;a href="#" style="
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        "&gt;Home&lt;/a&gt;
+        &lt;a href="#" style="
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        "&gt;About&lt;/a&gt;
+        &lt;a href="#" style="
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        "&gt;Contact&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/nav&gt;</code></pre>
+                    
+                    <div class="live-demo">
+                        <nav style="
+                            background: #2c3e50;
+                            padding: 0 20px;
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            height: 60px;
+                            border-radius: 8px 8px 0 0;
+                        ">
+                            <div style="
+                                color: white;
+                                font-size: 1.5rem;
+                                font-weight: bold;
+                            ">
+                                MyLogo
+                            </div>
+                            
+                            <div style="display: flex; gap: 20px;">
+                                <a href="#" style="
+                                    color: white;
+                                    text-decoration: none;
+                                    padding: 8px 16px;
+                                    border-radius: 4px;
+                                    transition: background 0.3s;
+                                ">Home</a>
+                                <a href="#" style="
+                                    color: white;
+                                    text-decoration: none;
+                                    padding: 8px 16px;
+                                    border-radius: 4px;
+                                    transition: background 0.3s;
+                                ">About</a>
+                                <a href="#" style="
+                                    color: white;
+                                    text-decoration: none;
+                                    padding: 8px 16px;
+                                    border-radius: 4px;
+                                    transition: background 0.3s;
+                                ">Contact</a>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Next Steps -->
+            <section class="concept-section">
+                <h2>Prossimi Passi</h2>
+                
+                <div class="definition">
+                    <p>Mentre inline styling e internal stylesheet sono utili per situazioni specifiche, per progetti reali è fondamentale imparare CSS esterno. Ecco cosa imparerai nel prossimo corso:</p>
+                </div>
+
+                <div class="next-steps">
+                    <div class="step">
+                        <h4>🎨 CSS Esterno</h4>
+                        <p>File CSS separati per migliore organizzazione</p>
+                        <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>
+                    </div>
+                    <div class="step">
+                        <h4>📐 Box Model</h4>
+                        <p>Margin, padding, border e dimensioni</p>
+                        <code>box-sizing: border-box;</code>
+                    </div>
+                    <div class="step">
+                        <h4>🎯 Layout Moderni</h4>
+                        <p>Flexbox e Grid per layout complessi</p>
+                        <code>display: flex; display: grid;</code>
+                    </div>
+                    <div class="step">
+                        <h4>📱 Responsive Design</h4>
+                        <p>Media queries per dispositivi diversi</p>
+                        <code>@media (max-width: 768px)</code>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>Transizione a CSS Esterno</h3>
+                    <pre><code>&lt;!-- Da internal a external --&gt;
+
+&lt;!-- PRIMA (Internal) --&gt;
+&lt;style&gt;
+    .my-class {
+        color: red;
+        padding: 20px;
+    }
+&lt;/style&gt;
+
+&lt;!-- DOPO (External) --&gt;
+&lt;!-- In style.css --&gt;
+.my-class {
+    color: red;
+    padding: 20px;
+}
+
+&lt;!-- In HTML --&gt;
+&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+                    
+                    <p class="explanation">
+                        <strong>Consiglio:</strong> Inizia con internal stylesheet per imparare, poi passa a CSS esterno man mano che il progetto cresce. Questo approccio ti permette di comprendere i concetti CSS in un contesto familiare prima di affrontare l'organizzazione di file multipli.
+                    </p>
+                </div>
+            </section>
+
+
+            <!-- Aggiungi questa sezione dopo la parte sullo styling nel Capitolo 4 -->
+
+<!-- Colors and Fonts -->
+<section class="concept-section">
+    <h2>Colors and Font Properties</h2>
+    
+    <div class="definition">
+        <p>Colori e font sono fondamentali per creare esperienze visive accattivanti e leggibili. Vediamo come applicarli con HTML e CSS base.</p>
+    </div>
+
+    <!-- Color Formats -->
+    <div class="code-example">
+        <h3>Formati Colore</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🎨 Nomi Colori</h4>
+<pre><code>color: red;
+background: blue;
+border: 2px solid green;</code></pre>
+<div class="color-demo">
+    <div class="color-box" style="background: red;"></div>
+    <div class="color-box" style="background: blue;"></div>
+    <div class="color-box" style="background: green;"></div>
+</div>
+</div>
+
+<div class="code-block">
+<h4>🔢 HEX Values</h4>
+<pre><code>color: #FF0000;    /* Rosso */
+color: #00FF00;    /* Verde */
+color: #0000FF;    /* Blu */
+color: #FFFFFF;    /* Bianco */
+color: #000000;    /* Nero */</code></pre>
+<div class="color-demo">
+    <div class="color-box" style="background: #FF0000;"></div>
+    <div class="color-box" style="background: #00FF00;"></div>
+    <div class="color-box" style="background: #0000FF;"></div>
+</div>
+</div>
+
+<div class="code-block">
+<h4>🌈 RGB Values</h4>
+<pre><code>color: rgb(255, 0, 0);
+color: rgb(0, 255, 0);
+color: rgb(0, 0, 255);
+color: rgb(255, 255, 255);</code></pre>
+<div class="color-demo">
+    <div class="color-box" style="background: rgb(255,0,0)"></div>
+    <div class="color-box" style="background: rgb(0,255,0)"></div>
+    <div class="color-box" style="background: rgb(0,0,255)"></div>
+</div>
+</div>
+        </div>
+    </div>
+
+    <!-- Practical Color Examples -->
+    <div class="code-example">
+        <h3>Esempi Pratici Colori</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>Inline Styling</h4>
+<pre><code>&lt;p style="color: #2c3e50;"&gt;
+    Testo scuro
+&lt;/p&gt;
+
+&lt;div style="background: #3498db;"&gt;
+    Sfondo blu
+&lt;/div&gt;
+
+&lt;span style="color: white; 
+             background: #e74c3c;"&gt;
+    Testo bianco su rosso
+&lt;/span&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>Internal Stylesheet</h4>
+<pre><code>&lt;style&gt;
+.header {
+    color: #ffffff;
+    background: #2c3e50;
+}
+
+.alert {
+    color: #721c24;
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+&lt;/style&gt;</code></pre>
+</div>
+        </div>
+
+        <div class="live-demo">
+            <div style="display: grid; gap: 15px;">
+                <p style="color: #2c3e50; margin: 0;">Testo scuro</p>
+                <div style="background: #3498db; color: white; padding: 10px; border-radius: 4px;">Sfondo blu</div>
+                <span style="color: white; background: #e74c3c; padding: 5px 10px; border-radius: 3px;">Testo bianco su rosso</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Font Properties -->
+    <div class="code-example">
+        <h3>Proprietà Font Essenziali</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🔤 font-family</h4>
+<pre><code>font-family: Arial;
+font-family: "Times New Roman";
+font-family: Arial, sans-serif;
+font-family: monospace;</code></pre>
+<div class="font-demo">
+    <p style="font-family: Arial;">Arial</p>
+    <p style="font-family: monospace;">Monospace</p>
+</div>
+</div>
+
+<div class="code-block">
+<h4>📏 font-size</h4>
+<pre><code>font-size: 16px;
+font-size: 1.2em;
+font-size: 120%;
+font-size: large;</code></pre>
+<div class="font-demo">
+    <p style="font-size: 12px;">12px - Piccolo</p>
+    <p style="font-size: 16px;">16px - Normale</p>
+    <p style="font-size: 24px;">24px - Grande</p>
+</div>
+</div>
+
+<div class="code-block">
+<h4>⚖️ font-weight</h4>
+<pre><code>font-weight: normal;
+font-weight: bold;
+font-weight: 600;
+font-weight: 900;</code></pre>
+<div class="font-demo">
+    <p style="font-weight: 300;">300 - Light</p>
+    <p style="font-weight: normal;">400 - Normal</p>
+    <p style="font-weight: bold;">700 - Bold</p>
+</div>
+</div>
+
+<div class="code-block">
+<h4>🔠 font-style</h4>
+<pre><code>font-style: normal;
+font-style: italic;
+font-style: oblique;</code></pre>
+<div class="font-demo">
+    <p style="font-style: normal;">Normal</p>
+    <p style="font-style: italic;">Italic</p>
+</div>
+</div>
+        </div>
+    </div>
+
+    <!-- Practical Font Examples -->
+    <div class="code-example">
+        <h3>Esempi Pratici Font</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>Inline Styling</h4>
+<pre><code>&lt;p style="
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+"&gt;
+    Testo stilizzato
+&lt;/p&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>Internal Stylesheet</h4>
+<pre><code>&lt;style&gt;
+.heading {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.code {
+    font-family: monospace;
+    font-size: 0.9em;
+    font-weight: 400;
+}
+&lt;/style&gt;</code></pre>
+</div>
+        </div>
+
+        <div class="live-demo">
+            <div style="display: grid; gap: 15px;">
+                <p style="font-family: Arial, sans-serif; font-size: 18px; font-weight: bold; font-style: italic; margin: 0;">
+                    Testo Arial Bold Italic 18px
+                </p>
+                <p style="font-family: Georgia, serif; font-size: 24px; font-weight: 700; margin: 0;">
+                    Heading Georgia Bold 24px
+                </p>
+                <p style="font-family: monospace; font-size: 14px; margin: 0;">
+                    Codice Monospace 14px
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Complete Examples -->
+    <div class="code-example">
+        <h3>Esempi Completamente Stilizzati</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>Card Component</h4>
+<pre><code>&lt;div style="
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+"&gt;
+    &lt;h3 style="
+        color: #2c3e50;
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-top: 0;
+    "&gt;Titolo Card&lt;/h3&gt;
+    &lt;p style="
+        color: #666666;
+        font-size: 1rem;
+        line-height: 1.5;
+    "&gt;Contenuto della card...&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>Alert Message</h4>
+<pre><code>&lt;div style="
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+    padding: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+"&gt;
+    ✅ Operazione completata con successo!
+&lt;/div&gt;</code></pre>
+</div>
+        </div>
+
+        <div class="live-demo">
+            <div style="display: grid; gap: 20px;">
+                <!-- Card Demo -->
+                <div style="
+                    background: #ffffff;
+                    border: 1px solid #e0e0e0;
+                    border-radius: 8px;
+                    padding: 20px;
+                    font-family: Arial, sans-serif;
+                    max-width: 300px;
+                ">
+                    <h4 style="
+                        color: #2c3e50;
+                        font-size: 1.3rem;
+                        font-weight: 600;
+                        margin-top: 0;
+                    ">Titolo Card</h4>
+                    <p style="
+                        color: #666666;
+                        font-size: 1rem;
+                        line-height: 1.5;
+                        margin: 0;
+                    ">Contenuto della card con stili completi applicati tramite inline styling.</p>
+                </div>
+
+                <!-- Alert Demo -->
+                <div style="
+                    background: #d4edda;
+                    color: #155724;
+                    border: 1px solid #c3e6cb;
+                    border-radius: 4px;
+                    padding: 12px;
+                    font-family: Arial, sans-serif;
+                    font-size: 0.9rem;
+                ">
+                    ✅ Operazione completata con successo!
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Best Practices -->
+    <div class="code-example">
+        <h3>Best Practices Essenziali</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🎯 Contrasto Leggibile</h4>
+<pre><code>/* ✅ Buon contrasto */
+color: white;
+background: #2c3e50;
+
+/* ❌ Contrasto scarso */
+color: lightgray;
+background: white;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>📱 Font Scalabili</h4>
+<pre><code>/* ✅ Scalabile */
+font-size: 1.1em;
+font-size: 110%;
+
+/* ❌ Fisso (poco accessibile) */
+font-size: 12px;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>🔤 Fallback Fonts</h4>
+<pre><code>/* ✅ Con fallback */
+font-family: Arial, sans-serif;
+
+/* ❌ Senza fallback */
+font-family: "Custom Font";</code></pre>
+</div>
+        </div>
+
+        <div class="live-demo">
+            <div style="display: grid; gap: 15px;">
+                <div style="background: #2c3e50; color: white; padding: 15px; border-radius: 4px;">
+                    ✅ Contrasto ottimo - Bianco su blu scuro
+                </div>
+                <div style="background: white; color: lightgray; padding: 15px; border-radius: 4px; border: 1px solid #ddd;">
+                    ❌ Contrasto scarso - Grigio chiaro su bianco
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Aggiungi questa sezione dopo colors e fonts nel Capitolo 4 -->
+
+<!-- Span and Div Elements -->
+<section class="concept-section">
+    <h2>Elementi &lt;span&gt; e &lt;div&gt;</h2>
+    
+    <div class="definition">
+        <p><code>&lt;span&gt;</code> e <code>&lt;div&gt;</code> sono contenitori per layout e styling. Non hanno significato semantico ma sono essenziali per organizzare il contenuto.</p>
+    </div>
+
+    <!-- Span Element -->
+    <div class="code-example">
+        <h3>L'Elemento &lt;span&gt; (Inline)</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🎯 Per testo specifico</h4>
+<pre><code>&lt;p&gt;
+    Questo è un &lt;span style="color: red;"&gt;
+    testo rosso&lt;/span&gt; in un paragrafo.
+&lt;/p&gt;</code></pre>
+<div class="live-demo-small">
+    <p>Questo è un <span style="color: red;">testo rosso</span> in un paragrafo.</p>
+</div>
+</div>
+
+<div class="code-block">
+<h4>🎨 Multipli stili inline</h4>
+<pre><code>&lt;p&gt;
+    Parola &lt;span style="
+        background: yellow;
+        font-weight: bold;
+        padding: 2px 5px;
+    "&gt;evidenziata&lt;/span&gt; nel testo.
+&lt;/p&gt;</code></pre>
+<div class="live-demo-small">
+    <p>Parola <span style="background: yellow; font-weight: bold; padding: 2px 5px;">evidenziata</span> nel testo.</p>
+</div>
+</div>
+        </div>
+    </div>
+
+    <!-- Div Element -->
+    <div class="code-example">
+        <h3>L'Elemento &lt;div&gt; (Block)</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>📦 Contenitore gruppo elementi</h4>
+<pre><code>&lt;div style="
+    border: 2px solid #3498db;
+    padding: 20px;
+    margin: 10px 0;
+"&gt;
+    &lt;h3&gt;Titolo&lt;/h3&gt;
+    &lt;p&gt;Contenuto&lt;/p&gt;
+    &lt;button&gt;Bottone&lt;/button&gt;
+&lt;/div&gt;</code></pre>
+<div class="live-demo-small">
+    <div style="border: 2px solid #3498db; padding: 20px; margin: 10px 0; border-radius: 4px;">
+        <h4 style="margin-top: 0;">Titolo</h4>
+        <p>Contenuto del div</p>
+        <button style="padding: 8px 16px;">Bottone</button>
+    </div>
+</div>
+</div>
+
+<div class="code-block">
+<h4>🎨 Layout con styling</h4>
+<pre><code>&lt;div style="
+    background: #f8f9fa;
+    padding: 30px;
+    text-align: center;
+"&gt;
+    &lt;h2&gt;Sezione Hero&lt;/h2&gt;
+    &lt;p&gt;Testo descrittivo&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+<div class="live-demo-small">
+    <div style="background: #f8f9fa; padding: 30px; text-align: center; border-radius: 4px;">
+        <h3 style="margin-top: 0;">Sezione Hero</h3>
+        <p>Testo descrittivo della sezione</p>
+    </div>
+</div>
+</div>
+        </div>
+    </div>
+
+    <!-- Comparison -->
+    <div class="code-example">
+        <h3>Confronto &lt;span&gt; vs &lt;div&gt;</h3>
+        <div class="comparison-table">
+            <div class="comparison-row">
+                <div class="comparison-header">Caratteristica</div>
+                <div class="comparison-header">&lt;span&gt;</div>
+                <div class="comparison-header">&lt;div&gt;</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-cell">Tipo</div>
+                <div class="comparison-cell">Inline</div>
+                <div class="comparison-cell">Block</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-cell">Uso</div>
+                <div class="comparison-cell">Parte di testo</div>
+                <div class="comparison-cell">Gruppo elementi</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-cell">Esempio</div>
+                <div class="comparison-cell">Parola <span style="color: red;">rossa</span></div>
+                <div class="comparison-cell">Container con bordo</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- When to Use -->
+    <div class="code-example">
+        <h3>Quando Usare</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>✅ Usa &lt;span&gt; per:</h4>
+<pre><code>/* Stile parte di testo */
+&lt;span style="color: blue;"&gt;parola&lt;/span&gt;
+
+/* Icone inline */
+&lt;span&gt;📧&lt;/span&gt; Email
+
+/* Testo con classe */
+&lt;span class="highlight"&gt;importante&lt;/span&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>✅ Usa &lt;div&gt; per:</h4>
+<pre><code>/* Gruppi di elementi */
+&lt;div class="card"&gt;
+    &lt;h3&gt;Titolo&lt;/h3&gt;
+    &lt;p&gt;Testo&lt;/p&gt;
+&lt;/div&gt;
+
+/* Layout sections */
+&lt;div class="header"&gt;
+    &lt;nav&gt;...&lt;/nav&gt;
+&lt;/div&gt;
+
+/* Container styling */
+&lt;div style="padding: 20px;"&gt;
+    Contenuto
+&lt;/div&gt;</code></pre>
+</div>
+        </div>
+    </div>
+
+    <!-- Practical Examples -->
+    <div class="code-example">
+        <h3>Esempi Pratici</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>📝 Testo con &lt;span&gt;</h4>
+<pre><code>&lt;p&gt;
+    Il prezzo è 
+    &lt;span style="
+        color: #e74c3c;
+        font-weight: bold;
+        font-size: 1.2em;
+    "&gt;
+        €29,99
+    &lt;/span&gt;
+    invece di 
+    &lt;span style="
+        text-decoration: line-through;
+        color: #999;
+    "&gt;
+        €49,99
+    &lt;/span&gt;
+&lt;/p&gt;</code></pre>
+<div class="live-demo-small">
+    <p>Il prezzo è <span style="color: #e74c3c; font-weight: bold; font-size: 1.2em;">€29,99</span> invece di <span style="text-decoration: line-through; color: #999;">€49,99</span></p>
+</div>
+</div>
+
+<div class="code-block">
+<h4>📦 Layout con &lt;div&gt;</h4>
+<pre><code>&lt;div style="
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: #f8f9fa;
+"&gt;
+    &lt;div style="
+        flex: 1;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+    "&gt;
+        Colonna 1
+    &lt;/div&gt;
+    &lt;div style="
+        flex: 1;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+    "&gt;
+        Colonna 2
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+<div class="live-demo-small">
+    <div style="display: flex; gap: 20px; padding: 20px; background: #f8f9fa; border-radius: 4px;">
+        <div style="flex: 1; background: white; padding: 20px; border-radius: 8px; text-align: center;">Colonna 1</div>
+        <div style="flex: 1; background: white; padding: 20px; border-radius: 8px; text-align: center;">Colonna 2</div>
+    </div>
+</div>
+</div>
+        </div>
+    </div>
+
+    <!-- Important Notes -->
+    <div class="code-example">
+        <h3>Note Importanti</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🎯 Punti Chiave</h4>
+<ul style="margin: 0; padding-left: 1.2rem;">
+    <li><strong>&lt;span&gt;</strong> è inline - rimane nel flusso del testo</li>
+    <li><strong>&lt;div&gt;</strong> è block - crea un nuovo blocco</li>
+    <li>Nessuno ha significato semantico</li>
+    <li>Usali solo per styling e layout</li>
+    <li>Per contenuto significativo, usa elementi semantici</li>
+</ul>
+</div>
+
+<div class="code-block">
+<h4>🚫 Cosa Evitare</h4>
+<pre><code>/* ❌ Non usare div per testo */
+&lt;div&gt;Questo è un paragrafo&lt;/div&gt;
+
+/* ✅ Usa invece */
+&lt;p&gt;Questo è un paragrafo&lt;/p&gt;
+
+/* ❌ Non usare span per blocchi */
+&lt;span style="display: block;"&gt;
+    Contenuto blocco
+&lt;/span&gt;
+
+/* ✅ Usa invece */
+&lt;div&gt;Contenuto blocco&lt;/div&gt;</code></pre>
+</div>
+        </div>
+    </div>
+</section>
+
+<!-- Aggiungi questa sezione come finale del Capitolo 4 -->
+
+<!-- Global Attributes -->
+<section class="concept-section">
+    <h2>Global Attributes</h2>
+    
+    <div class="definition">
+        <p>Gli attributi globali possono essere aggiunti a <strong>qualsiasi elemento HTML</strong> per aggiungere funzionalità comuni.</p>
+    </div>
+
+    <!-- ID Attribute -->
+    <div class="code-example">
+        <h3>L'Attributo id</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🎯 Unico per elemento</h4>
+<pre><code>&lt;div id="header"&gt;
+    Intestazione
+&lt;/div&gt;
+
+&lt;p id="main-text"&gt;
+    Testo principale
+&lt;/p&gt;
+
+&lt;button id="submit-btn"&gt;
+    Invia
+&lt;/button&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>💡 Usi principali</h4>
+<ul style="margin: 0; padding-left: 1.2rem;">
+    <li><strong>CSS specifico</strong> - Stile per un elemento unico</li>
+    <li><strong>JavaScript</strong> - Selezionare elementi specifici</li>
+    <li><strong>Anchor links</strong> - Collegamenti interni</li>
+</ul>
+</div>
+        </div>
+
+        <div class="live-demo-small">
+            <div style="display: grid; gap: 10px;">
+                <div style="padding: 10px; background: #e8f4fd; border-radius: 4px;">
+                    <strong>#header</strong> - Elemento unico
+                </div>
+                <div style="padding: 10px; background: #e8f4fd; border-radius: 4px;">
+                    <strong>#main-text</strong> - Solo questo elemento
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Class Attribute -->
+    <div class="code-example">
+        <h3>L'Attributo class</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🎯 Multipli elementi</h4>
+<pre><code>&lt;button class="btn"&gt;Primo&lt;/button&gt;
+&lt;button class="btn"&gt;Secondo&lt;/button&gt;
+&lt;button class="btn primary"&gt;Terzo&lt;/button&gt;
+
+&lt;div class="card"&gt;Card 1&lt;/div&gt;
+&lt;div class="card"&gt;Card 2&lt;/div&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>💡 Usi principali</h4>
+<ul style="margin: 0; padding-left: 1.2rem;">
+    <li><strong>CSS riutilizzabile</strong> - Stile per gruppi</li>
+    <li><strong>JavaScript</strong> - Selezionare gruppi</li>
+    <li><strong>Organizzazione</strong> - Codice più pulito</li>
+</ul>
+</div>
+        </div>
+
+        <div class="live-demo-small">
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                <button style="padding: 8px 16px; background: #95a5a6; color: white; border: none; border-radius: 4px;">.btn</button>
+                <button style="padding: 8px 16px; background: #95a5a6; color: white; border: none; border-radius: 4px;">.btn</button>
+                <button style="padding: 8px 16px; background: #3498db; color: white; border: none; border-radius: 4px;">.btn.primary</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ID vs Class -->
+    <div class="code-example">
+        <h3>Confronto id vs class</h3>
+        <div class="comparison-table">
+            <div class="comparison-row">
+                <div class="comparison-header">Caratteristica</div>
+                <div class="comparison-header">id</div>
+                <div class="comparison-header">class</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-cell">Unicità</div>
+                <div class="comparison-cell">✅ Unico per pagina</div>
+                <div class="comparison-cell">🔁 Multipli elementi</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-cell">CSS</div>
+                <div class="comparison-cell">#nome-id</div>
+                <div class="comparison-cell">.nome-classe</div>
+            </div>
+            <div class="comparison-row">
+                <div class="comparison-cell">Uso</div>
+                <div class="comparison-cell">Elementi unici</div>
+                <div class="comparison-cell">Gruppi elementi</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Title Attribute -->
+    <div class="code-example">
+        <h3>L'Attributo title</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>💡 Tooltip informativo</h4>
+<pre><code>&lt;button title="Clicca per maggiori informazioni"&gt;
+    Info
+&lt;/button&gt;
+
+&lt;a href="#" title="Vai alla homepage"&gt;
+    Home
+&lt;/a&gt;
+
+&lt;abbr title="HyperText Markup Language"&gt;
+    HTML
+&lt;/abbr&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>🎯 Quando usare</h4>
+<ul style="margin: 0; padding-left: 1.2rem;">
+    <li>Spiegazioni aggiuntive</li>
+    <li>Testo alternativo per icone</li>
+    <li>Informazioni di contesto</li>
+</ul>
+</div>
+        </div>
+
+        <div class="live-demo-small">
+            <div style="display: flex; gap: 15px; align-items: center;">
+                <button style="padding: 8px 16px;" title="Clicca per maggiori informazioni">Info</button>
+                <a href="#" style="color: #3498db;" title="Vai alla homepage">Home</a>
+                <span title="HyperText Markup Language">HTML</span>
+            </div>
+            <p style="margin: 10px 0 0 0; font-size: 0.8em; color: #666;">Passa il mouse sugli elementi per vedere i tooltip</p>
+        </div>
+    </div>
+
+    <!-- Other Important Attributes -->
+    <div class="code-example">
+        <h3>Altri Attributi Importanti</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🔤 lang</h4>
+<pre><code>&lt;html lang="it"&gt;
+&lt;span lang="en"&gt;Hello&lt;/span&gt;</code></pre>
+<p style="margin: 0.5rem 0 0 0; font-size: 0.9em; color: #666;">Lingua del contenuto</p>
+</div>
+
+<div class="code-block">
+<h4>🚫 hidden</h4>
+<pre><code>&lt;div hidden&gt;
+    Contenuto nascosto
+&lt;/div&gt;</code></pre>
+<p style="margin: 0.5rem 0 0 0; font-size: 0.9em; color: #666;">Nasconde elementi</p>
+</div>
+
+<div class="code-block">
+<h4>⌨️ accesskey</h4>
+<pre><code>&lt;button accesskey="s"&gt;
+    Salva (Alt+S)
+&lt;/button&gt;</code></pre>
+<p style="margin: 0.5rem 0 0 0; font-size: 0.9em; color: #666;">Scorciatoia tastiera</p>
+</div>
+        </div>
+    </div>
+
+    <!-- Event Attributes -->
+    <div class="code-example">
+        <h3>Event Attributes (Base)</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🖱️ Interazioni utente</h4>
+<pre><code>&lt;button onclick="alert('Ciao!')"&gt;
+    Cliccami
+&lt;/button&gt;
+
+&lt;div onmouseover="this.style.background='yellow'"&gt;
+    Passa il mouse
+&lt;/div&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>🎯 Eventi comuni</h4>
+<ul style="margin: 0; padding-left: 1.2rem;">
+    <li><strong>onclick</strong> - Al click</li>
+    <li><strong>onmouseover</strong> - Mouse sopra</li>
+    <li><strong>onmouseout</strong> - Mouse fuori</li>
+    <li><strong>onkeydown</strong> - Tasto premuto</li>
+</ul>
+</div>
+        </div>
+
+        <div class="live-demo-small">
+            <div style="display: grid; gap: 10px;">
+                <button style="padding: 8px 16px; background: #3498db; color: white; border: none; border-radius: 4px;">
+                    Cliccami (onclick)
+                </button>
+                <div style="padding: 15px; background: #f8f9fa; border-radius: 4px; border: 1px solid #ddd; transition: background 0.3s;">
+                    Passa il mouse (onmouseover)
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data Attributes -->
+    <div class="code-example">
+        <h3>Data Attributes</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>💾 Dati personalizzati</h4>
+<pre><code>&lt;div data-user-id="123"&gt;
+    Profilo utente
+&lt;/div&gt;
+
+&lt;button data-action="delete"&gt;
+    Elimina
+&lt;/button&gt;
+
+&lt;li data-price="29.99"&gt;
+    Prodotto
+&lt;/li&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>🎯 Casi d'uso</h4>
+<ul style="margin: 0; padding-left: 1.2rem;">
+    <li>ID per JavaScript</li>
+    <li>Configurazioni</li>
+    <li>Dati aggiuntivi</li>
+    <li>Stati elementi</li>
+</ul>
+</div>
+        </div>
+
+        <div class="live-demo-small">
+            <div style="border: 1px solid #e9ecef; border-radius: 4px; padding: 15px;">
+                <div style="margin-bottom: 10px;">
+                    <strong>Utente:</strong> 
+                    <span style="background: #e8f4fd; padding: 2px 6px; border-radius: 3px;">
+                        data-user-id="123"
+                    </span>
+                </div>
+                <div style="margin-bottom: 10px;">
+                    <strong>Azione:</strong> 
+                    <span style="background: #fde8e6; padding: 2px 6px; border-radius: 3px;">
+                        data-action="delete"
+                    </span>
+                </div>
+                <div>
+                    <strong>Prezzo:</strong> 
+                    <span style="background: #e8f6f3; padding: 2px 6px; border-radius: 3px;">
+                        data-price="29.99"
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Summary -->
+    <div class="code-example">
+        <h3>Riepilogo Finale</h3>
+        <div class="simple-code">
+<div class="code-block">
+<h4>🎯 Attributi più usati</h4>
+<pre><code>&lt;!-- Identificazione --&gt;
+&lt;div id="unique" class="group"&gt;
+
+&lt;!-- Styling --&gt;
+&lt;span style="color: red;"&gt;
+
+&lt;!-- Metadati --&gt;
+&lt;button title="Info" data-id="123"&gt;
+
+&lt;!-- Eventi --&gt;
+&lt;button onclick="doSomething()"&gt;</code></pre>
+</div>
+
+<div class="code-block">
+<h4>💡 Best Practices</h4>
+<ul style="margin: 0; padding-left: 1.2rem;">
+    <li>Usa <strong>id</strong> per elementi unici</li>
+    <li>Usa <strong>class</strong> per gruppi</li>
+    <li><strong>title</strong> per informazioni extra</li>
+    <li><strong>data-*</strong> per dati personalizzati</li>
+    <li>Mantieni i nomi descrittivi</li>
+</ul>
+</div>
+        </div>
+    </div>
+</section>
+        </div>
+    </div>
+
+    <footer>
+        <p>Appunti Corso HTML - Capitolo 4: Enhancing Web Presentation</p>
+    </footer>
+</body>
+</html>

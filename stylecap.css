@@ -1,0 +1,2765 @@
+/* Stili specifici per il Capitolo 1 */
+
+/* Sezioni concetto */
+.concept-section {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.concept-section:last-child {
+    border-bottom: none;
+}
+
+/* Esempi di codice */
+.code-example {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    position: relative;
+}
+
+.code-example h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.code-example pre {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 1rem 0;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.code-example code {
+    font-family: 'Courier New', monospace;
+}
+
+/* Spiegazioni */
+.explanation {
+    background: #e8f4fd;
+    border-left: 4px solid #3498db;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-radius: 0 4px 4px 0;
+}
+
+.explanation strong {
+    color: #2c3e50;
+}
+
+/* Esempi pratici */
+.practical-example {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+}
+
+.visual-demo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.block-demo {
+    background: #3498db;
+    color: white;
+    padding: 1rem;
+    border-radius: 4px;
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.inline-demo {
+    background: #e74c3c;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Confronti side-by-side */
+.encoding-examples,
+.comparison-examples,
+.attributes-examples,
+.structure-comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.example-item {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.example-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Ruoli HTML/CSS/JS */
+.role-explanation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.role-item {
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background: #f8f9fa;
+}
+
+.role-item h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.role-item:nth-child(1) {
+    border-top: 4px solid #3498db;
+}
+
+.role-item:nth-child(2) {
+    border-top: 4px solid #e74c3c;
+}
+
+.role-item:nth-child(3) {
+    border-top: 4px solid #f39c12;
+}
+
+/* Struttura DOM ad albero */
+.dom-explanation {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.tree-structure {
+    font-family: 'Courier New', monospace;
+    margin: 1rem 0;
+}
+
+.tree-node {
+    padding: 0.5rem 1rem;
+    background: #2c3e50;
+    color: white;
+    margin: 0.25rem 0;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.tree-children {
+    margin-left: 2rem;
+    border-left: 2px solid #bdc3c7;
+    padding-left: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .encoding-examples,
+    .comparison-examples,
+    .attributes-examples,
+    .structure-comparison {
+        grid-template-columns: 1fr;
+    }
+    
+    .role-explanation {
+        grid-template-columns: 1fr;
+    }
+    
+    .visual-demo {
+        flex-direction: column;
+    }
+    
+    .inline-demo {
+        display: block;
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* Miglioramenti per la leggibilità del codice */
+pre code {
+    display: block;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.code-example pre::-webkit-scrollbar {
+    height: 8px;
+}
+
+.code-example pre::-webkit-scrollbar-track {
+    background: #34495e;
+    border-radius: 0 0 4px 4px;
+}
+
+.code-example pre::-webkit-scrollbar-thumb {
+    background: #3498db;
+    border-radius: 4px;
+}
+
+
+
+
+/* Stili aggiuntivi per il Capitolo 2 */
+
+/* Demo headings */
+.headings-demo h1,
+.headings-demo h2,
+.headings-demo h3,
+.headings-demo h4,
+.headings-demo h5,
+.headings-demo h6 {
+    border-left: 4px solid #3498db;
+    padding-left: 15px;
+    margin: 15px 0;
+}
+
+/* Formattazione esempi */
+.formatting-examples {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.live-demo {
+    background: white;
+    padding: 1rem;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    margin: 1rem 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Citazioni */
+.quotations-examples {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+/* Liste overview */
+.lists-overview {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.list-type {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.list-type h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.list-type ul,
+.list-type ol,
+.list-type dl {
+    text-align: left;
+    margin: 1rem 0;
+}
+
+/* Stili per elementi demo */
+kbd {
+    background: #2c3e50;
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+}
+
+samp {
+    background: #e74c3c;
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+}
+
+code {
+    background: #f8f9fa;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+    font-family: 'Courier New', monospace;
+    color: #e74c3c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .formatting-examples,
+    .quotations-examples {
+        grid-template-columns: 1fr;
+    }
+    
+    .lists-overview {
+        grid-template-columns: 1fr;
+    }
+    
+    .code-examples {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Miglioramenti per demo visive */
+.live-demo p {
+    margin: 0.5rem 0;
+}
+
+.live-demo blockquote {
+    margin: 1rem 0;
+}
+
+/* Esempi codice side-by-side */
+.code-examples {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+
+/* Stili per le tabelle - Capitolo 2 */
+.table-moderna {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+}
+
+.table-moderna th,
+.table-moderna td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.table-moderna th {
+    background-color: #2c3e50;
+    color: white;
+    font-weight: bold;
+}
+
+.table-moderna tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.table-moderna tr:hover {
+    background-color: #e8f4fd;
+}
+
+/* Stili per esempi deprecati */
+.code-example.warning {
+    border-left: 4px solid #e74c3c;
+}
+
+.warning-text {
+    background: #fde8e8 !important;
+    border-left-color: #e74c3c !important;
+    color: #c0392b;
+}
+
+/* Miglioramenti responsive per tabelle */
+.live-demo table {
+    max-width: 100%;
+    overflow-x: auto;
+    display: block;
+}
+
+/* Stili per accessibilità */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+
+
+/* Stili per il Capitolo 3 - Immagini */
+
+/* Breakdown attributi immagini */
+.attributes-breakdown {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.attr-item {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+.attr-item h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.attr-item code {
+    background: #2c3e50;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+/* Confronto formati immagine */
+.formats-comparison {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.format-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.format-demo {
+    width: 100%;
+    height: 100px;
+    border-radius: 6px;
+    margin: 1rem 0;
+    border: 1px solid #ddd;
+}
+
+.format-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.format-item ul {
+    text-align: left;
+    margin: 1rem 0;
+    font-size: 0.9em;
+}
+
+.format-item li {
+    margin: 0.3rem 0;
+}
+
+/* Formati moderni */
+.modern-formats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.modern-format {
+    background: #e8f4fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+.modern-format h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+/* Percorsi immagini */
+.path-examples {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.path-demo {
+    margin-top: 1rem;
+}
+
+.path-item {
+    background: #f8f9fa;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 6px;
+    border-left: 4px solid #27ae60;
+}
+
+.path-item code {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.path-item span {
+    color: #666;
+    font-size: 0.9em;
+    margin-left: 1rem;
+}
+
+/* Immagini responsive */
+.responsive-explanation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.resp-item {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.resp-item h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.resp-item ul {
+    margin: 1rem 0;
+}
+
+.resp-item li {
+    margin: 0.5rem 0;
+    font-size: 0.9em;
+}
+
+/* Attributi deprecati */
+.deprecated-comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.deprecated-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.attributes-mapping {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.mapping-item {
+    background: #fff3cd;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
+    border: 1px solid #ffeaa7;
+}
+
+.mapping-item h4 {
+    color: #856404;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* Best practices */
+.best-practices {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.practice-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.practice-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .attributes-breakdown,
+    .formats-comparison,
+    .modern-formats,
+    .path-examples,
+    .responsive-explanation,
+    .deprecated-comparison,
+    .attributes-mapping,
+    .best-practices {
+        grid-template-columns: 1fr;
+    }
+    
+    .formats-comparison,
+    .modern-formats {
+        gap: 1rem;
+    }
+}
+
+/* Miglioramenti visivi */
+.live-demo .responsive-demo {
+    border: 2px dashed #3498db;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+
+/* Stili per il Capitolo 3 - Link HTML */
+
+/* Anatomia dei link */
+.link-anatomy {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.anatomy-item {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #e9ecef;
+}
+
+.anatomy-item h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+/* Tipi di link */
+.link-types {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.link-type-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.link-type-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+/* Link di protocollo */
+.protocol-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.protocol-item {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+.protocol-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+/* Sicurezza link */
+.security-best-practices {
+    background: #e8f4fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    border-left: 4px solid #3498db;
+}
+
+.security-best-practices h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.security-item {
+    background: white;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+}
+
+.security-item h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+/* Attributi avanzati */
+.advanced-attributes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.attr-advanced-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.attr-advanced-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Elementi come link */
+.element-links-examples {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.element-link-item {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #9b59b6;
+}
+
+.element-link-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+/* Demo link states */
+.live-demo .link-states {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    text-align: center;
+}
+
+.live-demo .link-state {
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .link-anatomy,
+    .link-types,
+    .protocol-links,
+    .advanced-attributes {
+        grid-template-columns: 1fr;
+    }
+    
+    .live-demo .link-states {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Miglioramenti per demo */
+.live-demo a {
+    transition: all 0.3s ease;
+}
+
+.live-demo a:hover {
+    opacity: 0.8;
+}
+
+/* Stili per il Capitolo 3 - Video e Audio */
+
+/* Supporto formati */
+.format-support {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.format-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.format-support-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem;
+}
+
+.support-bar {
+    height: 8px;
+    border-radius: 4px;
+    flex: 1;
+}
+
+.format-support-item span {
+    font-size: 0.9em;
+    color: #666;
+    min-width: 100px;
+}
+
+/* Tipi di tracce */
+.track-types {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.track-type {
+    background: #e8f4fd;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.track-type h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+/* Dettaglio attributi */
+.attribute-detail {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+    border-left: 4px solid #3498db;
+}
+
+.attribute-detail h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+/* Strategie preload */
+.preload-comparison {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.preload-option {
+    background: white;
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+    text-align: center;
+}
+
+.preload-option h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+/* Guida formati */
+.format-guide {
+    margin: 2rem 0;
+}
+
+.format-section {
+    margin-bottom: 2rem;
+}
+
+.format-section h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+}
+
+.format-recommendation {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.format-card {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+    position: relative;
+}
+
+.format-card h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.compatibility {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: #27ae60;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.format-card ul {
+    margin: 1rem 0;
+    font-size: 0.9em;
+}
+
+.format-card li {
+    margin: 0.3rem 0;
+}
+
+/* Accessibilità */
+.accessibility-tips {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.accessibility-tip {
+    background: #e8f4fd;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.accessibility-tip h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* Demo media */
+.live-demo .media-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.live-demo .media-controls button {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.live-demo .progress-bar {
+    flex: 1;
+    background: #ddd;
+    border-radius: 4px;
+    height: 8px;
+    position: relative;
+}
+
+.live-demo .progress-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    border-radius: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .track-types,
+    .preload-comparison,
+    .accessibility-tips {
+        grid-template-columns: 1fr;
+    }
+    
+    .format-recommendation {
+        grid-template-columns: 1fr;
+    }
+    
+    .attributes-breakdown {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Screen reader only */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Stili per il Capitolo 3 - Form HTML */
+
+/* Casi d'uso */
+.use-cases {
+    margin: 2rem 0;
+}
+
+.use-cases-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.use-case {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+    text-align: center;
+}
+
+.use-case h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.use-case p {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Confronto metodi */
+.methods-comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.method-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.method-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.method-details {
+    margin-top: 1rem;
+}
+
+.method-details h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.method-details ul {
+    margin: 1rem 0;
+    font-size: 0.9em;
+}
+
+.method-details li {
+    margin: 0.3rem 0;
+}
+
+.url-example {
+    background: #2c3e50;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+    margin-top: 1rem;
+    word-break: break-all;
+}
+
+/* Tipi di input */
+.input-types-overview {
+    margin: 2rem 0;
+}
+
+.input-types-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.input-type {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.input-type h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.input-type p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 0.5rem;
+}
+
+.input-type code {
+    background: #f8f9fa;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8em;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.demo-input {
+    margin-top: 0.5rem;
+}
+
+/* Benefici labels */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.benefit {
+    background: #e8f4fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.benefit h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.benefit p {
+    color: #666;
+    font-size: 0.9em;
+}
+
+/* Demo form styling */
+.live-demo input,
+.live-demo select,
+.live-demo textarea {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 8px;
+    font-family: inherit;
+    font-size: 0.9em;
+}
+
+.live-demo input:focus,
+.live-demo select:focus,
+.live-demo textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.live-demo button {
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background 0.3s ease;
+}
+
+.live-demo button:hover {
+    background: #2980b9;
+}
+
+.live-demo button[type="reset"] {
+    background: #95a5a6;
+}
+
+.live-demo button[type="reset"]:hover {
+    background: #7f8c8d;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .use-cases-grid,
+    .methods-comparison,
+    .input-types-grid,
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .input-types-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .input-types-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Miglioramenti per demo */
+.live-demo .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.live-demo .form-group {
+    margin-bottom: 15px;
+}
+
+.live-demo .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+.live-demo .form-group small {
+    color: #666;
+    font-size: 0.8em;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Stili per il Capitolo 3 - Elementi Avanzati Form */
+
+/* Attributi textarea */
+.textarea-attributes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.attr-detail {
+    background: #f8f9fa;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
+    border: 1px solid #e9ecef;
+}
+
+.attr-detail h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.attr-detail p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 0.5rem;
+}
+
+/* Tipi di button */
+.button-types {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.button-type {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #e9ecef;
+}
+
+.button-type h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.button-type p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 0.5rem;
+}
+
+/* Attributi di validazione */
+.validation-attributes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin: 1.5rem 0;
+}
+
+.validation-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.validation-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.validation-item .live-demo {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+}
+
+/* Stili per demo fieldset */
+.live-demo fieldset {
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background: white;
+}
+
+.live-demo legend {
+    font-weight: bold;
+    color: #2c3e50;
+    padding: 0 10px;
+    background: white;
+}
+
+.live-demo fieldset[disabled] {
+    border-color: #95a5a6;
+    background: #f8f9fa;
+}
+
+.live-demo fieldset[disabled] legend {
+    color: #95a5a6;
+}
+
+/* Stili per select multipla */
+.live-demo select[multiple] {
+    height: auto;
+    min-height: 100px;
+}
+
+/* Miglioramenti responsive */
+@media (max-width: 768px) {
+    .textarea-attributes,
+    .button-types,
+    .validation-attributes {
+        grid-template-columns: 1fr;
+    }
+    
+    .live-demo .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Stili per input con validazione */
+.live-demo input:invalid {
+    border-color: #e74c3c;
+    background-color: #fde8e6;
+}
+
+.live-demo input:valid {
+    border-color: #27ae60;
+    background-color: #e8f6f3;
+}
+
+.live-demo input:focus:invalid {
+    box-shadow: 0 0 0 2px rgba(231, 76, 60, 0.2);
+}
+
+.live-demo input:focus:valid {
+    box-shadow: 0 0 0 2px rgba(39, 174, 96, 0.2);
+}
+
+/* Stili per demo buttons */
+.live-demo .btn-primary {
+    background: #3498db;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.live-demo .btn-primary:hover {
+    background: #2980b9;
+}
+
+.live-demo .btn-secondary {
+    background: #95a5a6;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.live-demo .btn-secondary:hover {
+    background: #7f8c8d;
+}
+
+.live-demo .btn-outline {
+    background: transparent;
+    color: #3498db;
+    padding: 12px 20px;
+    border: 2px solid #3498db;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.live-demo .btn-outline:hover {
+    background: #3498db;
+    color: white;
+}
+
+
+/* Stili per il Capitolo 4 - Web Presentation */
+
+/* Panoramica metodi styling */
+.styling-methods-overview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.method-card {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    border: 2px solid #e9ecef;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.method-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.method-card h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.method-card p {
+    color: #666;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.method-card code {
+    background: #2c3e50;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.9em;
+    display: inline-block;
+}
+
+/* Pro e contro */
+.pros-cons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.pros, .cons {
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.pros {
+    background: #e8f6f3;
+    border-left: 4px solid #27ae60;
+}
+
+.cons {
+    background: #fde8e6;
+    border-left: 4px solid #e74c3c;
+}
+
+.pros h4, .cons h4 {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.pros ul, .cons ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.pros li, .cons li {
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+/* Guida utilizzo */
+.usage-guide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.usage-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.usage-item h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.usage-item ul {
+    margin-bottom: 1.5rem;
+}
+
+.usage-item li {
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.code-example.small {
+    margin: 1rem 0 0 0;
+}
+
+.code-example.small pre {
+    font-size: 0.8em;
+    padding: 1rem;
+}
+
+/* Prossimi passi */
+.next-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.step {
+    background: #e8f4fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 4px solid #3498db;
+}
+
+.step h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.step p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.step code {
+    background: #2c3e50;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8em;
+    display: inline-block;
+}
+
+/* Miglioramenti demo */
+.live-demo .card-demo {
+    max-width: 300px;
+    margin: 0 auto;
+}
+
+.live-demo nav {
+    margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .styling-methods-overview,
+    .pros-cons,
+    .usage-guide {
+        grid-template-columns: 1fr;
+    }
+    
+    .next-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .next-steps {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Stili per esempi codice */
+.code-example.warning {
+    border-left: 4px solid #e74c3c;
+}
+
+.code-example.warning .explanation {
+    background: #fde8e6;
+    border-left-color: #e74c3c;
+}
+
+/* Stili per Colors e Fonts - Capitolo 4 */
+
+/* Layout codice semplificato */
+.simple-code {
+    display: grid;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.code-block {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.code-block h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.code-block pre {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 0;
+    font-size: 0.9em;
+    line-height: 1.4;
+}
+
+.code-block code {
+    font-family: 'Courier New', monospace;
+}
+
+/* Demo colori */
+.color-demo {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+}
+
+.color-box {
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+/* Demo font */
+.font-demo {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+}
+
+.font-demo p {
+    margin: 0.5rem 0;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 4px;
+}
+
+/* Live demo migliorato */
+.live-demo {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .simple-code {
+        grid-template-columns: 1fr;
+    }
+    
+    .code-block pre {
+        font-size: 0.8em;
+    }
+}
+
+/* Miglioramenti visualizzazione codice */
+pre code {
+    display: block;
+    white-space: pre;
+    overflow-x: auto;
+}
+
+.code-block pre::-webkit-scrollbar {
+    height: 6px;
+}
+
+.code-block pre::-webkit-scrollbar-track {
+    background: #34495e;
+    border-radius: 0 0 4px 4px;
+}
+
+.code-block pre::-webkit-scrollbar-thumb {
+    background: #3498db;
+    border-radius: 3px;
+}
+
+/* Stili per Span e Div - Capitolo 4 */
+
+/* Tabella confronto */
+.comparison-table {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 1rem 0;
+}
+
+.comparison-row {
+    display: contents;
+}
+
+.comparison-header {
+    background: #2c3e50;
+    color: white;
+    padding: 1rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+.comparison-cell {
+    padding: 1rem;
+    border-bottom: 1px solid #e9ecef;
+    background: white;
+    text-align: center;
+}
+
+.comparison-row:last-child .comparison-cell {
+    border-bottom: none;
+}
+
+/* Live demo piccoli */
+.live-demo-small {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 0.9em;
+}
+
+/* Miglioramenti responsive */
+@media (max-width: 768px) {
+    .comparison-table {
+        grid-template-columns: 1fr;
+        font-size: 0.9em;
+    }
+    
+    .comparison-header,
+    .comparison-cell {
+        padding: 0.8rem;
+    }
+}
+
+/* Stili per liste nei code-block */
+.code-block ul {
+    margin: 1rem 0;
+    color: #2c3e50;
+}
+
+.code-block li {
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+/* Stili per Global Attributes - Capitolo 4 */
+
+/* Miglioramenti per demo interattive */
+.live-demo-small button:hover {
+    opacity: 0.8;
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+}
+
+.live-demo-small div:hover {
+    background: #fff3cd !important;
+    transition: background 0.3s ease;
+}
+
+/* Stili per codice nei blocchi */
+.code-block pre {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 0;
+    font-size: 0.9em;
+    line-height: 1.4;
+}
+
+.code-block ul {
+    margin: 1rem 0;
+    color: #2c3e50;
+}
+
+.code-block li {
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+    font-size: 0.9em;
+}
+
+/* Stili per span evidenziati */
+.live-demo-small span {
+    font-family: 'Courier New', monospace;
+    font-size: 0.8em;
+}
+
+/* Responsive improvements */
+@media (max-width: 768px) {
+    .simple-code {
+        grid-template-columns: 1fr;
+    }
+    
+    .live-demo-small {
+        font-size: 0.8em;
+    }
+}
+
+/* Stili per il Capitolo 5 - Semantic Markup */
+
+/* Griglia benefici */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.benefit {
+    background: #e8f4fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 4px solid #3498db;
+}
+
+.benefit h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.benefit p {
+    color: #666;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Elementi semantici */
+.semantic-elements {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.semantic-item {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.semantic-item h3 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.semantic-item p {
+    color: #666;
+    margin-bottom: 1rem;
+    font-size: 0.9em;
+}
+
+.semantic-item pre {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 0;
+    font-size: 0.8em;
+}
+
+/* Visualizzazione struttura pagina */
+.structure-visual {
+    margin: 2rem 0;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.page-structure {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.structure-item {
+    border: 2px solid #3498db;
+    border-radius: 8px;
+    padding: 1rem;
+    background: white;
+}
+
+.structure-item.header {
+    border-color: #e74c3c;
+}
+
+.structure-item.main {
+    border-color: #27ae60;
+}
+
+.structure-item.footer {
+    border-color: #f39c12;
+}
+
+.structure-item span {
+    font-weight: bold;
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.structure-nested {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.structure-medium {
+    border: 1px dashed #3498db;
+    border-radius: 4px;
+    padding: 0.8rem;
+    background: #e8f4fd;
+}
+
+.structure-small {
+    background: #f8f9fa;
+    padding: 0.5rem;
+    border-radius: 3px;
+    font-size: 0.8em;
+    color: #666;
+}
+
+/* Elementi inline semantici */
+.inline-semantic-elements {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.inline-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.inline-item h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.inline-item p {
+    color: #666;
+    font-size: 0.8em;
+    margin-bottom: 0.5rem;
+}
+
+.inline-item pre {
+    background: #f8f9fa;
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-size: 0.7em;
+    margin-bottom: 0.5rem;
+}
+
+.demo-text {
+    font-size: 0.9em;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 4px;
+    margin-top: 0.5rem;
+}
+
+/* Confronto semantico vs non semantico */
+.comparison-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 1rem 0;
+}
+
+.comparison-column h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    text-align: center;
+    padding: 0.5rem;
+    border-radius: 4px;
+}
+
+.comparison-column:first-child h4 {
+    background: #fde8e6;
+    color: #e74c3c;
+}
+
+.comparison-column:last-child h4 {
+    background: #e8f6f3;
+    color: #27ae60;
+}
+
+/* Differenze chiave */
+.key-differences {
+    margin: 2rem 0;
+}
+
+.differences-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.difference-item {
+    background: #e8f4fd;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.difference-item strong {
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.difference-item p {
+    color: #666;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Best practices */
+.best-practices-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+.practice-item {
+    background: #e8f6f3;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #27ae60;
+}
+
+.practice-item h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.practice-item p {
+    color: #666;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .benefits-grid,
+    .semantic-elements,
+    .inline-semantic-elements,
+    .comparison-grid,
+    .differences-grid,
+    .best-practices-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .structure-nested {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .inline-semantic-elements {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Stili per Accessibility - Capitolo 5 */
+
+/* Ragioni accessibilità */
+.accessibility-reasons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.reason {
+    background: #e8f4fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 4px solid #3498db;
+}
+
+.reason h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.reason p {
+    color: #666;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Principi WCAG */
+.wcag-principles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.principle {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.principle h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.principle ul {
+    margin: 1rem 0 0 0;
+    padding-left: 1.2rem;
+}
+
+.principle li {
+    margin-bottom: 0.3rem;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Pratiche essenziali */
+.essential-practices {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.practice-block {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.practice-block h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.practice-block pre {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 0;
+    font-size: 0.8em;
+}
+
+/* Demo contrasto */
+.contrast-demo {
+    margin-top: 1rem;
+    display: grid;
+    gap: 0.5rem;
+}
+
+.good-contrast {
+    background: #2c3e50;
+    color: white;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.bad-contrast {
+    background: white;
+    color: lightgray;
+    padding: 0.8rem;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+/* Accessibilità semantica */
+.semantic-accessibility {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.semantic-example {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.semantic-example h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+/* ARIA basics */
+.aria-basics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.aria-item {
+    background: #e8f4fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.aria-item h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+/* Strumenti testing */
+.testing-tools {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.tool {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.tool h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.tool ul {
+    margin: 0;
+    padding-left: 1rem;
+    text-align: left;
+}
+
+.tool li {
+    margin-bottom: 0.3rem;
+    font-size: 0.8em;
+    color: #666;
+}
+
+/* Checklist */
+.checklist {
+    display: grid;
+    gap: 0.8rem;
+    margin: 1.5rem 0;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #e8f6f3;
+    border-radius: 6px;
+    border-left: 4px solid #27ae60;
+}
+
+.checklist-item input {
+    transform: scale(1.2);
+}
+
+.checklist-item label {
+    color: #2c3e50;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Key takeaways */
+.key-takeaways {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.takeaway {
+    background: #fff3cd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    border-left: 4px solid #f39c12;
+}
+
+.takeaway h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.takeaway p {
+    color: #666;
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .accessibility-reasons,
+    .wcag-principles,
+    .essential-practices,
+    .semantic-accessibility,
+    .aria-basics,
+    .testing-tools,
+    .key-takeaways {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .testing-tools {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Stili per il Capitolo 6 - Beyond Basics */
+
+/* Favicon */
+.favicon-implementation {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.favicon-item {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.favicon-item h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.favicon-item pre {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 0;
+    font-size: 0.8em;
+}
+
+/* Demo favicon */
+.favicon-demo {
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.browser-tab {
+    display: flex;
+    align-items: center;
+    background: #e9ecef;
+    border-radius: 8px 8px 0 0;
+    padding: 8px 12px;
+    max-width: 300px;
+    margin: 0 auto;
+    border: 1px solid #dee2e6;
+}
+
+.tab-favicon {
+    background: #3498db;
+    color: white;
+    width: 16px;
+    height: 16px;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7em;
+    margin-right: 8px;
+}
+
+.tab-title {
+    flex: 1;
+    font-size: 0.9em;
+    color: #495057;
+}
+
+.tab-close {
+    color: #6c757d;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Best practices */
+.practices-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.practice {
+    background: #e8f4fd;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.practice strong {
+    color: #2c3e50;
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.practice p {
+    color: #666;
+    font-size: 0.8em;
+    margin: 0;
+}
+
+/* iFrame examples */
+.iframe-examples {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.iframe-item {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.iframe-item h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.iframe-item pre {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 0;
+    font-size: 0.8em;
+}
+
+/* iFrame attributes */
+.iframe-attributes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.attribute-item {
+    background: #e8f4fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.attribute-item h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.attribute-item p {
+    color: #666;
+    font-size: 0.9em;
+    margin-bottom: 0.5rem;
+}
+
+.attribute-item code {
+    background: #2c3e50;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8em;
+}
+
+/* HTML Entities */
+.entities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.entity-item {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.entity-item h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.entity-list {
+    display: grid;
+    gap: 0.8rem;
+}
+
+.entity {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 1rem;
+    align-items: center;
+    padding: 0.8rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+}
+
+.entity code {
+    background: #2c3e50;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-family: 'Courier New', monospace;
+}
+
+.entity span {
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.entity small {
+    color: #666;
+    font-size: 0.8em;
+    text-align: right;
+}
+
+/* Emoji */
+.emoji-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.emoji-category {
+    background: white;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.emoji-category h4 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.emoji-list {
+    display: grid;
+    gap: 0.8rem;
+}
+
+.emoji-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.8rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+}
+
+.emoji-item span {
+    font-size: 1.5em;
+    min-width: 40px;
+    text-align: center;
+}
+
+.emoji-item code {
+    background: #2c3e50;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-family: 'Courier New', monospace;
+    flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .favicon-implementation,
+    .iframe-examples,
+    .entities-grid,
+    .emoji-grid,
+    .practices-grid,
+    .iframe-attributes {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .entity {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .emoji-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+}

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capitolo 6: HTML Beyond Basics - Appunti Corso HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylecap.css">
+</head>
+<body>
+    <header>
+        <h1>Capitolo 6: Exploring HTML Beyond Basics</h1>
+        <p>Favicon, iFrame, HTML Entities ed Emoji</p>
+        <a href="index.html" class="back-link">← Torna alla Home</a>
+    </header>
+    
+    <div class="container">
+        <div class="chapter-content">
+            <!-- Favicons -->
+            <section class="concept-section">
+                <h2>Favicons</h2>
+                
+                <div class="definition">
+                    <p>Le favicon sono piccole icone associate a un sito web che appaiono nella scheda del browser o nella barra dei preferiti.</p>
+                </div>
+
+                <div class="code-example">
+                    <h3>Implementazione Favicon</h3>
+                    <div class="favicon-implementation">
+                        <div class="favicon-item">
+                            <h4>🎯 Formato ICO (Tradizionale)</h4>
+                            <pre><code>&lt;head&gt;
+    &lt;link rel="icon" 
+          href="favicon.ico" 
+          type="image/x-icon"&gt;
+&lt;/head&gt;</code></pre>
+                        </div>
+
+                        <div class="favicon-item">
+                            <h4>🖼️ Formato PNG (Moderno)</h4>
+                            <pre><code>&lt;head&gt;
+    &lt;link rel="icon" 
+          href="favicon.png" 
+          type="image/png"&gt;
+&lt;/head&gt;</code></pre>
+                        </div>
+
+                        <div class="favicon-item">
+                            <h4>📱 Multipli Dimensioni</h4>
+                            <pre><code>&lt;head&gt;
+    &lt;link rel="icon" 
+          href="favicon.png"
+          type="image/png" 
+          sizes="16x16 32x32 64x64"&gt;
+&lt;/head&gt;</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="favicon-demo">
+                        <div class="browser-tab">
+                            <div class="tab-favicon">🎯</div>
+                            <div class="tab-title">Il Mio Sito Web</div>
+                            <div class="tab-close">×</div>
+                        </div>
+                        <p style="text-align: center; margin-top: 10px; color: #666; font-size: 0.9em;">La favicon appare accanto al titolo nella scheda del browser</p>
+                    </div>
+                </div>
+
+                <div class="best-practices">
+                    <h4>🎯 Best Practices Favicon</h4>
+                    <div class="practices-grid">
+                        <div class="practice">
+                            <strong>Dimensioni Multiple</strong>
+                            <p>16x16, 32x32, 64x64 per diversi dispositivi</p>
+                        </div>
+                        <div class="practice">
+                            <strong>Formati Supportati</strong>
+                            <p>ICO, PNG, GIF, SVG</p>
+                        </div>
+                        <div class="practice">
+                            <strong>Posizione File</strong>
+                            <p>Root directory del sito</p>
+                        </div>
+                        <div class="practice">
+                            <strong>Semplice e Riconoscibile</strong>
+                            <p>Icona chiara anche in dimensioni piccole</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- iFrames -->
+            <section class="concept-section">
+                <h2>iFrames (Inline Frames)</h2>
+                
+                <div class="definition">
+                    <p>Gli iFrame sono elementi HTML che permettono di incorporare contenuto esterno all'interno di una pagina web.</p>
+                </div>
+
+                <div class="code-example">
+                    <h3>iFrame Base</h3>
+                    <div class="iframe-examples">
+                        <div class="iframe-item">
+                            <h4>🎥 Video YouTube</h4>
+                            <pre><code>&lt;iframe 
+    src="https://www.youtube.com/embed/VIDEO_ID"
+    width="560" 
+    height="315"
+    frameborder="0"
+    allowfullscreen&gt;
+&lt;/iframe&gt;</code></pre>
+                        </div>
+
+                        <div class="iframe-item">
+                            <h4>🗺️ Mappa Google</h4>
+                            <pre><code>&lt;iframe
+    src="https://maps.google.com/maps?q=roma&amp;output=embed"
+    width="600"
+    height="450"
+    frameborder="0"&gt;
+&lt;/iframe&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>Attributi iFrame Importanti</h3>
+                    <div class="iframe-attributes">
+                        <div class="attribute-item">
+                            <h4>📏 width & height</h4>
+                            <p>Dimensioni dell'iframe</p>
+                            <code>width="560" height="315"</code>
+                        </div>
+                        <div class="attribute-item">
+                            <h4>🚫 frameborder</h4>
+                            <p>Bordo dell'iframe (0 = nessuno)</p>
+                            <code>frameborder="0"</code>
+                        </div>
+                        <div class="attribute-item">
+                            <h4>📜 scrolling</h4>
+                            <p>Scrollbar (yes/no/auto)</p>
+                            <code>scrolling="no"</code>
+                        </div>
+                        <div class="attribute-item">
+                            <h4>🛡️ sandbox</h4>
+                            <p>Sicurezza e restrizioni</p>
+                            <code>sandbox="allow-scripts"</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>iFrame Responsive</h3>
+                    <pre><code>&lt;!-- ❌ Dimensioni fisse (non responsive) --&gt;
+&lt;iframe src="video.html" 
+        width="560" 
+        height="315"&gt;
+&lt;/iframe&gt;
+
+&lt;!-- ✅ Responsive con CSS --&gt;
+&lt;div class="video-container"&gt;
+    &lt;iframe src="video.html"&gt;&lt;/iframe&gt;
+&lt;/div&gt;
+
+&lt;style&gt;
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+&lt;/style&gt;</code></pre>
+
+                    <div class="live-demo">
+                        <div style="border: 1px solid #ddd; border-radius: 8px; padding: 20px; background: #f8f9fa;">
+                            <h4 style="margin-top: 0;">Demo iFrame Responsive</h4>
+                            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border: 1px solid #ccc; border-radius: 4px;">
+                                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(45deg, #667eea, #764ba2); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">
+                                    iFrame Responsive<br>
+                                    (Si adatta al container)
+                                </div>
+                            </div>
+                            <p style="text-align: center; margin: 10px 0 0 0; color: #666; font-size: 0.9em;">Prova a ridimensionare la finestra →</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- HTML Entities -->
+            <section class="concept-section">
+                <h2>HTML Entities</h2>
+                
+                <div class="definition">
+                    <p>Le HTML entities sono codici speciali che rappresentano caratteri con significato speciale in HTML o simboli che non possono essere digitati direttamente.</p>
+                </div>
+
+                <div class="code-example">
+                    <h3>Entities Fondamentali</h3>
+                    <div class="entities-grid">
+                        <div class="entity-item">
+                            <h4>🔤 Caratteri Speciali</h4>
+                            <div class="entity-list">
+                                <div class="entity">
+                                    <code>&amp;lt;</code>
+                                    <span>&lt;</span>
+                                    <small>Less than</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;gt;</code>
+                                    <span>&gt;</span>
+                                    <small>Greater than</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;amp;</code>
+                                    <span>&amp;</span>
+                                    <small>Ampersand</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;quot;</code>
+                                    <span>"</span>
+                                    <small>Quotation mark</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="entity-item">
+                            <h4>©️ Simboli Legali</h4>
+                            <div class="entity-list">
+                                <div class="entity">
+                                    <code>&amp;copy;</code>
+                                    <span>©</span>
+                                    <small>Copyright</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;reg;</code>
+                                    <span>®</span>
+                                    <small>Registered</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;trade;</code>
+                                    <span>™</span>
+                                    <small>Trademark</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="entity-item">
+                            <h4>🔣 Simboli Matematici</h4>
+                            <div class="entity-list">
+                                <div class="entity">
+                                    <code>&amp;plusmn;</code>
+                                    <span>±</span>
+                                    <small>Plus/minus</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;times;</code>
+                                    <span>×</span>
+                                    <small>Multiplication</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;divide;</code>
+                                    <span>÷</span>
+                                    <small>Division</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="entity-item">
+                            <h4>🎯 Frecce e Forme</h4>
+                            <div class="entity-list">
+                                <div class="entity">
+                                    <code>&amp;larr;</code>
+                                    <span>←</span>
+                                    <small>Left arrow</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;rarr;</code>
+                                    <span>→</span>
+                                    <small>Right arrow</small>
+                                </div>
+                                <div class="entity">
+                                    <code>&amp;hearts;</code>
+                                    <span>♥</span>
+                                    <small>Heart</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>Esempi Pratici Entities</h3>
+                    <pre><code>&lt;!-- Caratteri speciali in HTML --&gt;
+&lt;p&gt;
+    Per scrivere &amp;lt;div&amp;gt; in HTML, 
+    usa le entities.
+&lt;/p&gt;
+
+&lt;!-- Simboli legali --&gt;
+&lt;footer&gt;
+    &amp;copy; 2024 La Mia Azienda &amp;reg;
+&lt;/footer&gt;
+
+&lt;!-- Frecce di navigazione --&gt;
+&lt;button&gt;
+    Precedente &amp;larr;
+&lt;/button&gt;
+&lt;button&gt;
+    Successivo &amp;rarr;
+&lt;/button&gt;</code></pre>
+
+                    <div class="live-demo">
+                        <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; background: white;">
+                            <p style="margin: 0 0 15px 0;">
+                                Per scrivere &lt;div&gt; in HTML, usa le entities.
+                            </p>
+                            <footer style="border-top: 1px solid #e9ecef; padding-top: 15px; color: #666;">
+                                © 2024 La Mia Azienda ®
+                            </footer>
+                            <div style="display: flex; gap: 10px; margin-top: 15px;">
+                                <button style="padding: 8px 16px; border: 1px solid #ddd; border-radius: 4px; background: #f8f9fa;">
+                                    Precedente ←
+                                </button>
+                                <button style="padding: 8px 16px; border: 1px solid #ddd; border-radius: 4px; background: #f8f9fa;">
+                                    Successivo →
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Emojis -->
+            <section class="concept-section">
+                <h2>Emojis in HTML</h2>
+                
+                <div class="definition">
+                    <p>Gli emoji possono essere inseriti in HTML usando entità numeriche o rappresentazioni Unicode.</p>
+                </div>
+
+                <div class="code-example">
+                    <h3>Emoji Popolari</h3>
+                    <div class="emoji-grid">
+                        <div class="emoji-category">
+                            <h4>😄 Faccine</h4>
+                            <div class="emoji-list">
+                                <div class="emoji-item">
+                                    <span>😂</span>
+                                    <code>&amp;#128514;</code>
+                                </div>
+                                <div class="emoji-item">
+                                    <span>😍</span>
+                                    <code>&amp;#128525;</code>
+                                </div>
+                                <div class="emoji-item">
+                                    <span>🤔</span>
+                                    <code>&amp;#129300;</code>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="emoji-category">
+                            <h4>❤️ Simboli</h4>
+                            <div class="emoji-list">
+                                <div class="emoji-item">
+                                    <span>❤️</span>
+                                    <code>&amp;#10084;&amp;#65039;</code>
+                                </div>
+                                <div class="emoji-item">
+                                    <span>⭐</span>
+                                    <code>&amp;#11088;</code>
+                                </div>
+                                <div class="emoji-item">
+                                    <span>✅</span>
+                                    <code>&amp;#9989;</code>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="emoji-category">
+                            <h4>👏 Gest</h4>
+                            <div class="emoji-list">
+                                <div class="emoji-item">
+                                    <span>👏</span>
+                                    <code>&amp;#128079;</code>
+                                </div>
+                                <div class="emoji-item">
+                                    <span>🙏</span>
+                                    <code>&amp;#128591;</code>
+                                </div>
+                                <div class="emoji-item">
+                                    <span>👍</span>
+                                    <code>&amp;#128077;</code>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="emoji-category">
+                            <h4>🎯 Oggetti</h4>
+                            <div class="emoji-list">
+                                <div class="emoji-item">
+                                    <span>💻</span>
+                                    <code>&amp;#128187;</code>
+                                </div>
+                                <div class="emoji-item">
+                                    <span>📱</span>
+                                    <code>&amp;#128241;</code>
+                                </div>
+                                <div class="emoji-item">
+                                    <span>🎨</span>
+                                    <code>&amp;#127912;</code>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>Utilizzo Pratico Emoji</h3>
+                    <pre><code>&lt;!-- Emoji in testo --&gt;
+&lt;p&gt;
+    Benvenuto! 😊 Sono felice di vederti.
+&lt;/p&gt;
+
+&lt;!-- Emoji in liste --&gt;
+&lt;ul&gt;
+    &lt;li&gt;✅ Task completato&lt;/li&gt;
+    &lt;li&gt;⭐ Priorità alta&lt;/li&gt;
+    &lt;li&gt;💡 Nuova idea&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;!-- Emoji in bottoni --&gt;
+&lt;button&gt;
+    📧 Invia Email
+&lt;/button&gt;
+&lt;button&gt;
+    💾 Salva File
+&lt;/button&gt;</code></pre>
+
+                    <div class="live-demo">
+                        <div style="border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; background: white;">
+                            <p style="margin: 0 0 15px 0;">
+                                Benvenuto! 😊 Sono felice di vederti.
+                            </p>
+                            <ul style="margin: 0 0 15px 0; padding-left: 1.2rem;">
+                                <li>✅ Task completato</li>
+                                <li>⭐ Priorità alta</li>
+                                <li>💡 Nuova idea</li>
+                            </ul>
+                            <div style="display: flex; gap: 10px;">
+                                <button style="padding: 8px 16px; border: 1px solid #ddd; border-radius: 4px; background: #f8f9fa;">
+                                    📧 Invia Email
+                                </button>
+                                <button style="padding: 8px 16px; border: 1px solid #ddd; border-radius: 4px; background: #f8f9fa;">
+                                    💾 Salva File
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="best-practices">
+                    <h4>🎯 Consigli per gli Emoji</h4>
+                    <div class="practices-grid">
+                        <div class="practice">
+                            <strong>Usa con Moderazione</strong>
+                            <p>Troppi emoji possono distrarre</p>
+                        </div>
+                        <div class="practice">
+                            <strong>Accessibilità</strong>
+                            <p>Non sostituire testo importante con emoji</p>
+                        </div>
+                        <div class="practice">
+                            <strong>Compatibilità</strong>
+                            <p>Testa su diversi dispositivi</p>
+                        </div>
+                        <div class="practice">
+                            <strong>Contesto Appropriato</strong>
+                            <p>Usa emoji rilevanti per il contenuto</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>Appunti Corso HTML - Capitolo 6: HTML Beyond Basics (Parte 1)</p>
+    </footer>
+</body>
+</html>

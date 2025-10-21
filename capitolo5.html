@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capitolo 5: Semantic Markup - Appunti Corso HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylecap.css">
+</head>
+<body>
+    <header>
+        <h1>Capitolo 5: Semantic Markup and accessible websites</h1>
+        <p>HTML semantico - Elementi con significato</p>
+        <a href="index.html" class="back-link">← Torna alla Home</a>
+    </header>
+    
+    <div class="container">
+        <div class="chapter-content">
+            <!-- Introduction -->
+            <section class="concept-section">
+                <h2>Cos'è il Semantic Markup</h2>
+                
+                <div class="definition">
+                    <p>Il markup semantico usa tag HTML che <strong>convey meaning</strong> oltre alla semplice presentazione. A differenza di <code>&lt;div&gt;</code> e <code>&lt;span&gt;</code>, gli elementi semantici descrivono la struttura e il significato del contenuto.</p>
+                </div>
+
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <h4>♿ Accessibilità</h4>
+                        <p>Screen reader comprendono meglio la struttura</p>
+                    </div>
+                    <div class="benefit">
+                        <h4>🔍 SEO</h4>
+                        <p>Motori di ricerca indicizzano meglio</p>
+                    </div>
+                    <div class="benefit">
+                        <h4>👨‍💻 Manutenibilità</h4>
+                        <p>Codice più leggibile e organizzato</p>
+                    </div>
+                    <div class="benefit">
+                        <h4>🚀 Future-proof</h4>
+                        <p>Compatibile con tecnologie future</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Block-level Semantic Elements -->
+            <section class="concept-section">
+                <h2>Elementi Semantici Block-level</h2>
+                
+                <div class="definition">
+                    <p>Creano la struttura principale della pagina, iniziando su una nuova linea.</p>
+                </div>
+
+                <div class="semantic-elements">
+                    <!-- Header -->
+                    <div class="semantic-item">
+                        <h3>&lt;header&gt;</h3>
+                        <p>Contenuto introduttivo (logo, navigazione)</p>
+                        <pre><code>&lt;header&gt;
+    &lt;h1&gt;Il Mio Sito&lt;/h1&gt;
+    &lt;nav&gt;...&lt;/nav&gt;
+&lt;/header&gt;</code></pre>
+                    </div>
+
+                    <!-- Nav -->
+                    <div class="semantic-item">
+                        <h3>&lt;nav&gt;</h3>
+                        <p>Sezione di navigazione</p>
+                        <pre><code>&lt;nav&gt;
+    &lt;a href="/"&gt;Home&lt;/a&gt;
+    &lt;a href="/about"&gt;About&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+                    </div>
+
+                    <!-- Main -->
+                    <div class="semantic-item">
+                        <h3>&lt;main&gt;</h3>
+                        <p>Contenuto principale unico della pagina</p>
+                        <pre><code>&lt;main&gt;
+    &lt;article&gt;...&lt;/article&gt;
+    &lt;section&gt;...&lt;/section&gt;
+&lt;/main&gt;</code></pre>
+                    </div>
+
+                    <!-- Article -->
+                    <div class="semantic-item">
+                        <h3>&lt;article&gt;</h3>
+                        <p>Contenuto auto-contenuto e riutilizzabile</p>
+                        <pre><code>&lt;article&gt;
+    &lt;h2&gt;Titolo Articolo&lt;/h2&gt;
+    &lt;p&gt;Contenuto...&lt;/p&gt;
+&lt;/article&gt;</code></pre>
+                    </div>
+
+                    <!-- Section -->
+                    <div class="semantic-item">
+                        <h3>&lt;section&gt;</h3>
+                        <p>Gruppo di contenuti correlati</p>
+                        <pre><code>&lt;section&gt;
+    &lt;h2&gt;Introduzione&lt;/h2&gt;
+    &lt;p&gt;Testo introduttivo...&lt;/p&gt;
+&lt;/section&gt;</code></pre>
+                    </div>
+
+                    <!-- Aside -->
+                    <div class="semantic-item">
+                        <h3>&lt;aside&gt;</h3>
+                        <p>Contenuto correlato ma secondario</p>
+                        <pre><code>&lt;aside&gt;
+    &lt;h3&gt;Articoli Correlati&lt;/h3&gt;
+    &lt;ul&gt;...&lt;/ul&gt;
+&lt;/aside&gt;</code></pre>
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="semantic-item">
+                        <h3>&lt;footer&gt;</h3>
+                        <p>Piè di pagina o sezione</p>
+                        <pre><code>&lt;footer&gt;
+    &lt;p&gt;© 2024 Il Mio Sito&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Complete Page Structure -->
+            <section class="concept-section">
+                <h2>Struttura Completa di una Pagina</h2>
+                
+                <div class="code-example">
+                    <h3>Esempio di Layout Semantico</h3>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="it"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Il Mio Blog&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Il Mio Blog&lt;/h1&gt;
+        &lt;nav&gt;
+            &lt;a href="/"&gt;Home&lt;/a&gt;
+            &lt;a href="/about"&gt;Chi Sono&lt;/a&gt;
+            &lt;a href="/contact"&gt;Contatti&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/header&gt;
+
+    &lt;main&gt;
+        &lt;article&gt;
+            &lt;h2&gt;Titolo Articolo&lt;/h2&gt;
+            &lt;p&gt;Contenuto principale dell'articolo...&lt;/p&gt;
+        &lt;/article&gt;
+
+        &lt;aside&gt;
+            &lt;h3&gt;Articoli Recenti&lt;/h3&gt;
+            &lt;ul&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Articolo 1&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#"&gt;Articolo 2&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/aside&gt;
+    &lt;/main&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;© 2024 Il Mio Blog. Tutti i diritti riservati.&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    
+                    <div class="structure-visual">
+                        <div class="page-structure">
+                            <div class="structure-item header">
+                                <span>&lt;header&gt;</span>
+                                <div class="structure-nested">
+                                    <div class="structure-small">Logo</div>
+                                    <div class="structure-small">Navigazione</div>
+                                </div>
+                            </div>
+                            <div class="structure-item main">
+                                <span>&lt;main&gt;</span>
+                                <div class="structure-nested">
+                                    <div class="structure-medium">
+                                        <span>&lt;article&gt;</span>
+                                        <div class="structure-small">Contenuto Principale</div>
+                                    </div>
+                                    <div class="structure-medium">
+                                        <span>&lt;aside&gt;</span>
+                                        <div class="structure-small">Contenuto Secondario</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="structure-item footer">
+                                <span>&lt;footer&gt;</span>
+                                <div class="structure-small">Informazioni di contatto</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Inline Semantic Elements -->
+            <section class="concept-section">
+                <h2>Elementi Semantici Inline</h2>
+                
+                <div class="definition">
+                    <p>Modificano il significato di parti di testo senza creare nuovi blocchi.</p>
+                </div>
+
+                <div class="inline-semantic-elements">
+                    <div class="inline-item">
+                        <h4>&lt;strong&gt;</h4>
+                        <p>Importanza forte</p>
+                        <pre><code>Testo &lt;strong&gt;importante&lt;/strong&gt;</code></pre>
+                        <div class="demo-text">Testo <strong>importante</strong></div>
+                    </div>
+
+                    <div class="inline-item">
+                        <h4>&lt;em&gt;</h4>
+                        <p>Enfasi</p>
+                        <pre><code>Testo con &lt;em&gt;enfasi&lt;/em&gt;</code></pre>
+                        <div class="demo-text">Testo con <em>enfasi</em></div>
+                    </div>
+
+                    <div class="inline-item">
+                        <h4>&lt;mark&gt;</h4>
+                        <p>Testo evidenziato</p>
+                        <pre><code>Testo &lt;mark&gt;evidenziato&lt;/mark&gt;</code></pre>
+                        <div class="demo-text">Testo <mark>evidenziato</mark></div>
+                    </div>
+
+                    <div class="inline-item">
+                        <h4>&lt;cite&gt;</h4>
+                        <p>Titolo di un'opera</p>
+                        <pre><code>&lt;cite&gt;Il Nome della Rosa&lt;/cite&gt;</code></pre>
+                        <div class="demo-text"><cite>Il Nome della Rosa</cite></div>
+                    </div>
+
+                    <div class="inline-item">
+                        <h4>&lt;q&gt;</h4>
+                        <p>Citazione breve</p>
+                        <pre><code>&lt;q&gt;Stay hungry, stay foolish&lt;/q&gt;</code></pre>
+                        <div class="demo-text"><q>Stay hungry, stay foolish</q></div>
+                    </div>
+
+                    <div class="inline-item">
+                        <h4>&lt;abbr&gt;</h4>
+                        <p>Abbreviazione</p>
+                        <pre><code>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</code></pre>
+                        <div class="demo-text"><abbr title="HyperText Markup Language">HTML</abbr></div>
+                    </div>
+
+                    <div class="inline-item">
+                        <h4>&lt;time&gt;</h4>
+                        <p>Data/Ora</p>
+                        <pre><code>&lt;time datetime="2024-01-15"&gt;15 Gennaio 2024&lt;/time&gt;</code></pre>
+                        <div class="demo-text"><time datetime="2024-01-15">15 Gennaio 2024</time></div>
+                    </div>
+
+                    <div class="inline-item">
+                        <h4>&lt;code&gt;</h4>
+                        <p>Codice</p>
+                        <pre><code>&lt;code&gt;console.log()&lt;/code&gt;</code></pre>
+                        <div class="demo-text"><code>console.log()</code></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Practical Example -->
+            <section class="concept-section">
+                <h2>Esempio Pratico Completo</h2>
+                
+                <div class="code-example">
+                    <h3>Articolo con Markup Semantico</h3>
+                    <pre><code>&lt;article&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Importanza dell'HTML Semantico&lt;/h1&gt;
+        &lt;p&gt;
+            Pubblicato il 
+            &lt;time datetime="2024-01-15"&gt;15 Gennaio 2024&lt;/time&gt;
+            da &lt;strong&gt;Mario Rossi&lt;/strong&gt;
+        &lt;/p&gt;
+    &lt;/header&gt;
+
+    &lt;section&gt;
+        &lt;h2&gt;Perché usare HTML Semantico&lt;/h2&gt;
+        &lt;p&gt;
+            L'HTML semantico è &lt;em&gt;fondamentale&lt;/em&gt; per creare
+            siti web accessibili e &lt;mark&gt;facilmente indicizzabili&lt;/mark&gt;
+            dai motori di ricerca.
+        &lt;/p&gt;
+        
+        &lt;blockquote&gt;
+            &lt;p&gt;
+                &lt;q&gt;Il markup semantico migliora l'accessibilità
+                per tutti gli utenti&lt;/q&gt;
+            &lt;/p&gt;
+            &lt;footer&gt;
+                - &lt;cite&gt;Web Content Accessibility Guidelines&lt;/cite&gt;
+            &lt;/footer&gt;
+        &lt;/blockquote&gt;
+    &lt;/section&gt;
+
+    &lt;footer&gt;
+        &lt;p&gt;
+            Tag: &lt;code&gt;HTML&lt;/code&gt;, &lt;code&gt;Accessibilità&lt;/code&gt;
+        &lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/article&gt;</code></pre>
+                    
+                    <div class="live-demo">
+                        <article style="border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; background: white;">
+                            <header style="border-bottom: 1px solid #e9ecef; padding-bottom: 15px; margin-bottom: 20px;">
+                                <h2 style="margin-top: 0; color: #2c3e50;">Importanza dell'HTML Semantico</h2>
+                                <p style="color: #666; margin: 0;">
+                                    Pubblicato il <time datetime="2024-01-15">15 Gennaio 2024</time>
+                                    da <strong>Mario Rossi</strong>
+                                </p>
+                            </header>
+
+                            <section style="margin-bottom: 20px;">
+                                <h3 style="color: #2c3e50;">Perché usare HTML Semantico</h3>
+                                <p>
+                                    L'HTML semantico è <em>fondamentale</em> per creare
+                                    siti web accessibili e <mark>facilmente indicizzabili</mark>
+                                    dai motori di ricerca.
+                                </p>
+                                
+                                <blockquote style="
+                                    border-left: 4px solid #3498db;
+                                    padding-left: 15px;
+                                    margin: 20px 0;
+                                    color: #666;
+                                ">
+                                    <p style="margin: 0;">
+                                        <q>Il markup semantico migliora l'accessibilità
+                                        per tutti gli utenti</q>
+                                    </p>
+                                    <footer style="margin-top: 10px; font-style: italic;">
+                                        - <cite>Web Content Accessibility Guidelines</cite>
+                                    </footer>
+                                </blockquote>
+                            </section>
+
+                            <footer style="border-top: 1px solid #e9ecef; padding-top: 15px;">
+                                <p style="margin: 0; color: #666;">
+                                    Tag: <code style="background: #f8f9fa; padding: 2px 6px; border-radius: 3px;">HTML</code>, 
+                                    <code style="background: #f8f9fa; padding: 2px 6px; border-radius: 3px;">Accessibilità</code>
+                                </p>
+                            </footer>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Semantic vs Non-semantic -->
+            <section class="concept-section">
+                <h2>Semantico vs Non-Semantico</h2>
+                
+                <div class="code-example">
+                    <h3>Confronto Pratico</h3>
+                    <div class="comparison-grid">
+                        <div class="comparison-column">
+                            <h4>❌ Non Semantico</h4>
+                            <pre><code>&lt;div class="header"&gt;
+    &lt;div class="title"&gt;
+        Titolo Sito
+    &lt;/div&gt;
+    &lt;div class="nav"&gt;
+        &lt;span&gt;Home&lt;/span&gt;
+        &lt;span&gt;About&lt;/span&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="main-content"&gt;
+    &lt;div class="post"&gt;
+        &lt;div class="post-title"&gt;
+            Titolo Articolo
+        &lt;/div&gt;
+        &lt;div class="post-content"&gt;
+            Contenuto...
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+                        </div>
+
+                        <div class="comparison-column">
+                            <h4>✅ Semantico</h4>
+                            <pre><code>&lt;header&gt;
+    &lt;h1&gt;Titolo Sito&lt;/h1&gt;
+    &lt;nav&gt;
+        &lt;a href="#"&gt;Home&lt;/a&gt;
+        &lt;a href="#"&gt;About&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Titolo Articolo&lt;/h2&gt;
+        &lt;p&gt;Contenuto...&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="key-differences">
+                    <h4>🎯 Differenze Chiave</h4>
+                    <div class="differences-grid">
+                        <div class="difference-item">
+                            <strong>Leggibilità</strong>
+                            <p>Il codice semantico è più intuitivo</p>
+                        </div>
+                        <div class="difference-item">
+                            <strong>Accessibilità</strong>
+                            <p>Screen reader comprendono la struttura</p>
+                        </div>
+                        <div class="difference-item">
+                            <strong>SEO</strong>
+                            <p>Motori di ricerca capiscono il contenuto</p>
+                        </div>
+                        <div class="difference-item">
+                            <strong>Manutenibilità</strong>
+                            <p>Più facile da modificare e aggiornare</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Best Practices -->
+            <section class="concept-section">
+                <h2>Best Practices</h2>
+                
+                <div class="code-example">
+                    <h3>Linee Guida Essenziali</h3>
+                    <div class="best-practices-grid">
+                        <div class="practice-item">
+                            <h4>🎯 Usa un solo &lt;main&gt;</h4>
+                            <p>Il contenuto principale deve essere unico per pagina</p>
+                        </div>
+                        <div class="practice-item">
+                            <h4>📝 Heading gerarchia</h4>
+                            <p>Usa h1-h6 in ordine logico, senza saltare livelli</p>
+                        </div>
+                        <div class="practice-item">
+                            <h4>🔤 Elementi appropriati</h4>
+                            <p>Scegli l'elemento più specifico per il contenuto</p>
+                        </div>
+                        <div class="practice-item">
+                            <h4>♿ Accessibilità prima</h4>
+                            <p>Pensa all'esperienza utente con screen reader</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example warning">
+                    <h3>⚠️ Cose da Evitare</h3>
+                    <pre><code>&lt;!-- ❌ Non usare div quando esiste un elemento semantico --&gt;
+&lt;div class="header"&gt;...&lt;/div&gt;
+&lt;!-- ✅ Usa invece --&gt;
+&lt;header&gt;...&lt;/header&gt;
+
+&lt;!-- ❌ Non usare span per enfasi --&gt;
+&lt;span class="emphasis"&gt;testo importante&lt;/span&gt;
+&lt;!-- ✅ Usa invece --&gt;
+&lt;strong&gt;testo importante&lt;/strong&gt;
+
+&lt;!-- ❌ Non creare heading solo per styling --&gt;
+&lt;h3&gt;Testo normale&lt;/h3&gt;
+&lt;!-- ✅ Usa invece --&gt;
+&lt;p class="large-text"&gt;Testo normale&lt;/p&gt;</code></pre>
+                </div>
+            </section>
+
+
+            <!-- Aggiungi questa sezione come finale del Capitolo 5 -->
+
+<!-- Web Accessibility -->
+<section class="concept-section">
+    <h2>Web Accessibility</h2>
+    
+    <div class="definition">
+        <p>L'accessibilità web garantisce che <strong>tutti gli utenti</strong>, inclusi quelli con disabilità, possano percepire, comprendere, navigare e interagire con il tuo sito web.</p>
+    </div>
+
+    <!-- Why Important -->
+    <div class="code-example">
+        <h3>Perché è Importante</h3>
+        <div class="accessibility-reasons">
+            <div class="reason">
+                <h4>👥 Inclusività</h4>
+                <p>Rendi il sito accessibile a tutti gli utenti</p>
+            </div>
+            <div class="reason">
+                <h4>⚖️ Responsabilità Legale</h4>
+                <p>ADA (USA) e EAA (Europa) richiedono accessibilità</p>
+            </div>
+            <div class="reason">
+                <h4>📈 Audience più Ampia</h4>
+                <p>Raggiungi più utenti, inclusi quelli con disabilità</p>
+            </div>
+            <div class="reason">
+                <h4>🔍 SEO Migliorato</h4>
+                <p>Pratiche accessibilità allineate con SEO</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- WCAG Principles -->
+    <div class="code-example">
+        <h3>WCAG - Principi Fondamentali</h3>
+        <div class="wcag-principles">
+            <div class="principle">
+                <h4>👀 Percepibile</h4>
+                <p>Le informazioni devono essere presentate in modo percepibile</p>
+                <ul>
+                    <li>Testo alternativo per immagini</li>
+                    <li>Sottotitoli per video</li>
+                    <li>Contrasto colori adeguato</li>
+                </ul>
+            </div>
+            <div class="principle">
+                <h4>🎮 Operabile</h4>
+                <p>L'interfaccia deve essere utilizzabile</p>
+                <ul>
+                    <li>Navigazione da tastiera</li>
+                    <li>Tempo sufficiente per leggere</li>
+                    <li>Niente contenuti lampeggianti</li>
+                </ul>
+            </div>
+            <div class="principle">
+                <h4>🧠 Comprensibile</h4>
+                <p>Contenuto e interfaccia devono essere comprensibili</p>
+                <ul>
+                    <li>Linguaggio chiaro e semplice</li>
+                    <li>Navigazione consistente</li>
+                    <li>Aiuto per correggere errori</li>
+                </ul>
+            </div>
+            <div class="principle">
+                <h4>💪 Robusto</h4>
+                <p>Contenuto interpretabile da diverse tecnologie</p>
+                <ul>
+                    <li>HTML valido</li>
+                    <li>Compatibilità con screen reader</li>
+                    <li>Supporto tecnologie assistive</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Essential Practices -->
+    <div class="code-example">
+        <h3>Pratiche Essenziali</h3>
+        <div class="essential-practices">
+            <div class="practice-block">
+                <h4>📝 Testo Leggibile</h4>
+                <pre><code>/* ✅ Buona dimensione */
+font-size: 16px;
+line-height: 1.5;
+
+/* ✅ Contrasto adeguato */
+color: #000000;
+background: #ffffff;</code></pre>
+            </div>
+
+            <div class="practice-block">
+                <h4>🎨 Contrasto Colori</h4>
+                <pre><code>/* ✅ Alto contrasto */
+color: white;
+background: #2c3e50;
+
+/* ❌ Basso contrasto */
+color: lightgray;
+background: white;</code></pre>
+                <div class="contrast-demo">
+                    <div class="good-contrast">Testo ben leggibile</div>
+                    <div class="bad-contrast">Testo poco leggibile</div>
+                </div>
+            </div>
+
+            <div class="practice-block">
+                <h4>⌨️ Navigazione Tastiera</h4>
+                <pre><code>&lt;button tabindex="0"&gt;
+    Cliccabile da tastiera
+&lt;/button&gt;
+
+&lt;a href="#" style="outline: 2px solid blue;"&gt;
+    Focus visibile
+&lt;/a&gt;</code></pre>
+            </div>
+        </div>
+    </div>
+
+    <!-- Semantic HTML for Accessibility -->
+    <div class="code-example">
+        <h3>HTML Semantico per Accessibilità</h3>
+        <div class="semantic-accessibility">
+            <div class="semantic-example">
+                <h4>✅ Struttura Corretta</h4>
+                <pre><code>&lt;header&gt;
+    &lt;h1&gt;Titolo Principale&lt;/h1&gt;
+    &lt;nav&gt;Navigazione&lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Titolo Articolo&lt;/h2&gt;
+        &lt;p&gt;Contenuto...&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;</code></pre>
+            </div>
+
+            <div class="semantic-example">
+                <h4>🎯 Elementi Accessibili</h4>
+                <pre><code>&lt;!-- ✅ Immagine accessibile --&gt;
+&lt;img src="logo.jpg" 
+     alt="Logo Azienda - Soluzioni Web"&gt;
+
+&lt;!-- ✅ Link descrittivo --&gt;
+&lt;a href="/about"&gt;
+    Scopri chi siamo
+&lt;/a&gt;
+
+&lt;!-- ✅ Form accessibile --&gt;
+&lt;label for="email"&gt;Email:&lt;/label&gt;
+&lt;input type="email" id="email"&gt;</code></pre>
+            </div>
+        </div>
+    </div>
+
+    <!-- ARIA Basics -->
+    <div class="code-example">
+        <h3>ARIA - Basi Essenziali</h3>
+        <div class="aria-basics">
+            <div class="aria-item">
+                <h4>🎭 Ruoli ARIA</h4>
+                <pre><code>&lt;div role="button"&gt;
+    Pulsante personalizzato
+&lt;/div&gt;
+
+&lt;div role="navigation"&gt;
+    Menu di navigazione
+&lt;/div&gt;</code></pre>
+            </div>
+
+            <div class="aria-item">
+                <h4>📊 Stati e Proprietà</h4>
+                <pre><code>&lt;button aria-expanded="false"&gt;
+    Espandi menu
+&lt;/button&gt;
+
+&lt;div aria-hidden="true"&gt;
+    Contenuto nascosto
+&lt;/div&gt;
+
+&lt;input aria-invalid="true"&gt;
+    Campo con errore
+&lt;/input&gt;</code></pre>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testing Tools -->
+    <div class="code-example">
+        <h3>Strumenti di Test Essenziali</h3>
+        <div class="testing-tools">
+            <div class="tool">
+                <h4>🔧 Browser DevTools</h4>
+                <ul>
+                    <li>Chrome Accessibility Panel</li>
+                    <li>Firefox Accessibility Inspector</li>
+                    <li>Contrast Checker integrato</li>
+                </ul>
+            </div>
+
+            <div class="tool">
+                <h4>👁️ Screen Reader</h4>
+                <ul>
+                    <li>NVDA (Windows - gratuito)</li>
+                    <li>VoiceOver (macOS/iOS - integrato)</li>
+                    <li>Test navigazione vocale</li>
+                </ul>
+            </div>
+
+            <div class="tool">
+                <h4>⌨️ Test Tastiera</h4>
+                <ul>
+                    <li>Navigazione con Tab</li>
+                    <li>Focus visibile</li>
+                    <li>Attivazione con Enter/Space</li>
+                </ul>
+            </div>
+
+            <div class="tool">
+                <h4>🎨 Contrast Checker</h4>
+                <ul>
+                    <li>WebAIM Contrast Checker</li>
+                    <li>Contrast Ratio ≥ 4.5:1</li>
+                    <li>Test diversi colori</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Checklist -->
+    <div class="code-example">
+        <h3>Checklist Rapida Accessibilità</h3>
+        <div class="checklist">
+            <div class="checklist-item">
+                <input type="checkbox" checked>
+                <label>✅ HTML semantico usato correttamente</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" checked>
+                <label>✅ Testo alternativo per tutte le immagini</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" checked>
+                <label>✅ Contrasto colori sufficiente</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" checked>
+                <label>✅ Navigazione completa da tastiera</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" checked>
+                <label>✅ Form con label associati</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" checked>
+                <label>✅ Link descrittivi (non "clicca qui")</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" checked>
+                <label>✅ Heading hierarchy corretta</label>
+            </div>
+            <div class="checklist-item">
+                <input type="checkbox" checked>
+                <label>✅ Video con sottotitoli/trascrizioni</label>
+            </div>
+        </div>
+    </div>
+
+    <!-- Key Takeaways -->
+    <div class="code-example">
+        <h3>Punti Chiave da Ricordare</h3>
+        <div class="key-takeaways">
+            <div class="takeaway">
+                <h4>🎯 Inizia con HTML Semantico</h4>
+                <p>Usa gli elementi HTML corretti - è la base dell'accessibilità</p>
+            </div>
+            <div class="takeaway">
+                <h4>👁️ Pensa oltre il Mouse</h4>
+                <p>Testa sempre con tastiera e screen reader</p>
+            </div>
+            <div class="takeaway">
+                <h4>♿ Accessibilità ≠ Complessità</h4>
+                <p>Piccoli accorgimenti fanno grandi differenze</p>
+            </div>
+            <div class="takeaway">
+                <h4>🔄 Processo Continuo</h4>
+                <p>L'accessibilità va mantenuta nel tempo</p>
+            </div>
+        </div>
+    </div>
+</section>
+        </div>
+    </div>
+
+    <footer>
+        <p>Appunti Corso HTML - Capitolo 5: Semantic Markup</p>
+    </footer>
+</body>
+</html>

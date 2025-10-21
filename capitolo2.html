@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capitolo 2: Formatting Text - Appunti Corso HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="stylecap.css">
+</head>
+<body>
+    <header>
+        <h1>Capitolo 2: Formatting Text and Organizing Data</h1>
+        <p>Formattazione del testo, liste, tabelle e organizzazione dei contenuti</p>
+        <a href="index.html" class="back-link">← Torna alla Home</a>
+    </header>
+    
+    <div class="container">
+        <div class="chapter-content">
+            <!-- Headings -->
+            <section class="concept-section">
+                <h2>HTML Headings (Intestazioni)</h2>
+                
+                <div class="definition">
+                    <p>Le intestazioni HTML sono elementi speciali che definiscono titoli e sottotitoli di una pagina web. Creano una <strong>gerarchia visiva</strong> che aiuta sia gli utenti che i motori di ricerca a comprendere la struttura del contenuto.</p>
+                </div>
+                
+                <div class="code-example">
+                    <h3>Esempio Pratico di Gerarchia:</h3>
+                    <pre><code>&lt;h1&gt;Titolo Principale della Pagina&lt;/h1&gt;
+&lt;h2&gt;Introduzione&lt;/h2&gt;
+&lt;h3&gt;Sottosezione Introduzione&lt;/h3&gt;
+&lt;h2&gt;Caratteristiche Principali&lt;/h2&gt;
+&lt;h3&gt;Caratteristica 1&lt;/h3&gt;
+&lt;h3&gt;Caratteristica 2&lt;/h3&gt;
+&lt;h4&gt;Dettaglio Caratteristica 2&lt;/h4&gt;</code></pre>
+                </div>
+
+                <div class="practical-example">
+                    <h3>Dimensioni Predefinite dei Heading:</h3>
+                    <div class="headings-demo">
+                        <h1 style="margin: 10px 0;">Heading 1 - 32px (Titolo Principale)</h1>
+                        <h2 style="margin: 10px 0;">Heading 2 - 24px (Sezione Principale)</h2>
+                        <h3 style="margin: 10px 0;">Heading 3 - 18px (Sottosezione)</h3>
+                        <h4 style="margin: 10px 0;">Heading 4 - 16px (Sottosottosezione)</h4>
+                        <h5 style="margin: 10px 0;">Heading 5 - 14px (Livello Minore)</h5>
+                        <h6 style="margin: 10px 0;">Heading 6 - 12px (Livello Minimo)</h6>
+                    </div>
+                    <p class="explanation"><strong>Importante:</strong> Le dimensioni possono essere modificate con CSS. La gerarchia semantica (h1 → h2 → h3) è più importante delle dimensioni visive per l'accessibilità e il SEO.</p>
+                </div>
+            </section>
+
+            <!-- Paragraphs and Basic Formatting -->
+            <section class="concept-section">
+                <h2>Paragrafi e Formattazione Base</h2>
+                
+                <div class="definition">
+                    <p>Il tag <code>&lt;p&gt;</code> definisce paragrafi di testo. È un <strong>elemento block-level</strong> che occupa tutta la larghezza disponibile e crea spazio sopra e sotto il testo automaticamente.</p>
+                </div>
+
+                <div class="code-example">
+                    <h3>Esempio di Paragrafi:</h3>
+                    <pre><code>&lt;p&gt;Questo è il primo paragrafo del documento. 
+Contiene informazioni importanti sulla struttura base del testo.&lt;/p&gt;
+
+&lt;p&gt;Questo è il secondo paragrafo. 
+Nota come viene automaticamente separato dal primo 
+da uno spazio vuoto sopra e sotto.&lt;/p&gt;
+
+&lt;p&gt;Ogni paragrafo inizia su una nuova linea 
+e forma un blocco distinto di contenuto.&lt;/p&gt;</code></pre>
+                </div>
+            </section>
+
+            <!-- Inline Text Formatting -->
+            <section class="concept-section">
+                <h2>Formattazione Testo Inline</h2>
+                
+                <div class="definition">
+                    <p>HTML fornisce diversi tag inline per enfatizzare parti specifiche del testo all'interno di paragrafi o altri elementi. Questi tag <strong>non interrompono il flusso del testo</strong> e appaiono sulla stessa linea.</p>
+                </div>
+
+                <div class="formatting-examples">
+                    <div class="example-item">
+                        <h3>Strong - Enfasi Forte</h3>
+                        <pre><code>&lt;p&gt;Questo è un testo &lt;strong&gt;molto importante&lt;/strong&gt; 
+che richiede attenzione.&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Questo è un testo <strong>molto importante</strong> che richiede attenzione.</p>
+                        </div>
+                        <p class="explanation">Usato per testo che ha <strong>importanza forte</strong> nel contesto. Visivamente in grassetto, ma semanticamente indica importanza.</p>
+                    </div>
+
+                    <div class="example-item">
+                        <h3>Em - Enfasi</h3>
+                        <pre><code>&lt;p&gt;Dovresti &lt;em&gt;assolutamente&lt;/em&gt; 
+visitare questo posto.&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Dovresti <em>assolutamente</em> visitare questo posto.</p>
+                        </div>
+                        <p class="explanation">Indica <em>enfasi</em> sul testo. Visivamente in corsivo, ma semanticamente suggerisce che la parola dovrebbe essere letta con tono enfatico.</p>
+                    </div>
+
+                    <div class="example-item">
+                        <h3>Underline - Sottolineato</h3>
+                        <pre><code>&lt;p&gt;Il termine chiave è &lt;u&gt;sottolineato&lt;/u&gt; 
+per evidenziarlo.&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Il termine chiave è <u>sottolineato</u> per evidenziarlo.</p>
+                        </div>
+                        <p class="explanation">Usato per testo che deve essere <u>evidenziato visivamente</u>. Attenzione: spesso i link sono sottolineati, quindi usa con moderazione.</p>
+                    </div>
+                </div>
+
+                <div class="formatting-examples">
+                    <div class="example-item">
+                        <h3>Sup - Apice</h3>
+                        <pre><code>&lt;p&gt;La formula è: x&lt;sup&gt;2&lt;/sup&gt; + y&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;1&lt;sup&gt;°&lt;/sup&gt; posto, 2&lt;sup&gt;°&lt;/sup&gt; posto&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>La formula è: x<sup>2</sup> + y<sup>3</sup></p>
+                            <p>1<sup>°</sup> posto, 2<sup>°</sup> posto</p>
+                        </div>
+                    </div>
+
+                    <div class="example-item">
+                        <h3>Sub - Pedice</h3>
+                        <pre><code>&lt;p&gt;Formula chimica: H&lt;sub&gt;2&lt;/sub&gt;O&lt;/p&gt;
+&lt;p&gt;Notazione matematica: log&lt;sub&gt;10&lt;/sub&gt;&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Formula chimica: H<sub>2</sub>O</p>
+                            <p>Notazione matematica: log<sub>10</sub></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formatting-examples">
+                    <div class="example-item">
+                        <h3>Del - Testo Cancellato</h3>
+                        <pre><code>&lt;p&gt;Prezzo: &lt;del&gt;€100&lt;/del&gt; &lt;strong&gt;€75&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;La riunione era &lt;del&gt;lunedì&lt;/del&gt; martedì.&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Prezzo: <del>€100</del> <strong>€75</strong></p>
+                            <p>La riunione era <del>lunedì</del> martedì.</p>
+                        </div>
+                        <p class="explanation">Indica testo che è stato <del>rimosso o sostituito</del>. Utile per mostrare modifiche o sconti.</p>
+                    </div>
+
+                    <div class="example-item">
+                        <h3>Mark - Testo Evidenziato</h3>
+                        <pre><code>&lt;p&gt;La scadenza è &lt;mark&gt;15 marzo 2024&lt;/mark&gt;.&lt;/p&gt;
+&lt;p&gt;Ricorda: &lt;mark&gt;backup quotidiano&lt;/mark&gt; dei dati.&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>La scadenza è <mark>15 marzo 2024</mark>.</p>
+                            <p>Ricorda: <mark>backup quotidiano</mark> dei dati.</p>
+                        </div>
+                        <p class="explanation">Evidenzia testo importante come se fosse con un <mark>evidenziatore</mark>. Perfetto per punti chiave.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quotations -->
+            <section class="concept-section">
+                <h2>Citazioni e Riferimenti</h2>
+                
+                <div class="definition">
+                    <p>HTML fornisce diversi tag semantici per gestire citazioni e attribuzioni, fondamentali per il <strong>rispetto del copyright</strong> e la <strong>credibilità dei contenuti</strong>.</p>
+                </div>
+
+                <div class="quotations-examples">
+                    <div class="example-item">
+                        <h3>Q - Citazioni Brevi Inline</h3>
+                        <pre><code>&lt;p&gt;Come disse Steve Jobs: 
+&lt;q&gt;Stay hungry, stay foolish&lt;/q&gt;. 
+Questa filosofia ispira molti innovatori.&lt;/p&gt;
+
+&lt;p&gt;Il proverbio dice: 
+&lt;q cite="https://example.com/proverbi"&gt;
+Chi va piano, va sano e va lontano
+&lt;/q&gt;.&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Come disse Steve Jobs: <q>Stay hungry, stay foolish</q>. Questa filosofia ispira molti innovatori.</p>
+                            <p>Il proverbio dice: <q cite="https://example.com/proverbi">Chi va piano, va sano e va lontano</q>.</p>
+                        </div>
+                        <p class="explanation">Per <strong>citazioni brevi</strong> che si integrano nel flusso del testo. L'attributo <code>cite</code> specifica la fonte (non visibile ma accessibile).</p>
+                    </div>
+
+                    <div class="example-item">
+                        <h3>Blockquote - Citazioni Lunghe</h3>
+                        <pre><code>&lt;blockquote cite="https://www.gutenberg.org/ebooks/1342"&gt;
+    &lt;p&gt;It is a truth universally acknowledged, that a single 
+    man in possession of a good fortune, must be in want 
+    of a wife.&lt;/p&gt;
+    &lt;footer&gt;
+        - Jane Austen, &lt;cite&gt;Pride and Prejudice&lt;/cite&gt;
+    &lt;/footer&gt;
+&lt;/blockquote&gt;</code></pre>
+                        <div class="live-demo">
+                            <blockquote style="border-left: 4px solid #ccc; padding-left: 15px; margin: 15px 0;">
+                                <p>It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.</p>
+                                <footer style="font-style: italic; margin-top: 10px;">
+                                    - Jane Austen, <cite>Pride and Prejudice</cite>
+                                </footer>
+                            </blockquote>
+                        </div>
+                        <p class="explanation">Per <strong>citazioni estese</strong> che meritano una separazione visiva. Usa <code>&lt;footer&gt;</code> per l'attribuzione e <code>&lt;cite&gt;</code> per il titolo dell'opera.</p>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>Cite - Riferimenti a Opere</h3>
+                    <pre><code>&lt;p&gt;Il mio libro preferito è &lt;cite&gt;Il Nome della Rosa&lt;/cite&gt; 
+di Umberto Eco.&lt;/p&gt;
+
+&lt;p&gt;Ho appena visto &lt;cite&gt;Inception&lt;/cite&gt; 
+di Christopher Nolan.&lt;/p&gt;
+
+&lt;p&gt;La canzone &lt;cite&gt;Bohemian Rhapsody&lt;/cite&gt; 
+dei Queen è un capolavoro.&lt;/p&gt;</code></pre>
+                    <div class="live-demo">
+                        <p>Il mio libro preferito è <cite>Il Nome della Rosa</cite> di Umberto Eco.</p>
+                        <p>Ho appena visto <cite>Inception</cite> di Christopher Nolan.</p>
+                        <p>La canzone <cite>Bohemian Rhapsody</cite> dei Queen è un capolavoro.</p>
+                    </div>
+                    <p class="explanation">Il tag <code>&lt;cite&gt;</code> specifica il <strong>titolo di un'opera creativa</strong> (libro, film, canzone, etc.). Visivamente in corsivo, semanticamente identifica un riferimento.</p>
+                </div>
+            </section>
+
+            <!-- Line Breaks and Rules -->
+            <section class="concept-section">
+                <h2>Interruzioni e Separatori</h2>
+                
+                <div class="definition">
+                    <p>Elementi semplici ma essenziali per controllare il flusso del testo e creare separazioni visive nel contenuto.</p>
+                </div>
+
+                <div class="formatting-examples">
+                    <div class="example-item">
+                        <h3>Br - Interruzione di Linea</h3>
+                        <pre><code>&lt;p&gt;Nome: Mario Rossi&lt;br&gt;
+Indirizzo: Via Roma 123&lt;br&gt;
+Città: Milano&lt;br&gt;
+CAP: 20100&lt;/p&gt;
+
+&lt;p&gt;Prima riga&lt;br&gt;
+Seconda riga&lt;br&gt;
+Terza riga&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Nome: Mario Rossi<br>
+                            Indirizzo: Via Roma 123<br>
+                            Città: Milano<br>
+                            CAP: 20100</p>
+                        </div>
+                        <p class="explanation"><strong>Elemento vuoto</strong> che forza un'interruzione di linea. Usalo con moderazione - spesso è meglio usare CSS per il layout.</p>
+                    </div>
+
+                    <div class="example-item">
+                        <h3>Hr - Linea Orizzontale</h3>
+                        <pre><code>&lt;p&gt;Fine della prima sezione&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Inizio della seconda sezione&lt;/p&gt;
+
+&lt;hr&gt;
+&lt;footer&gt;
+    &lt;p&gt;Copyright 2024 - Il Mio Sito&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Fine della prima sezione</p>
+                            <hr>
+                            <p>Inizio della seconda sezione</p>
+                        </div>
+                        <p class="explanation">Crea una <strong>linea di separazione tematica</strong> tra sezioni di contenuto. Utile per dividere argomenti correlati ma distinti.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Computer Code -->
+            <section class="concept-section">
+                <h2>Codice e Testo Preformattato</h2>
+                
+                <div class="definition">
+                    <p>Tag specializzati per visualizzare codice informatico, input da tastiera e output di programma, preservando la formattazione originale.</p>
+                </div>
+
+                <div class="code-examples">
+                    <div class="example-item">
+                        <h3>Code - Codice Inline</h3>
+                        <pre><code>&lt;p&gt;Usa la funzione &lt;code&gt;console.log()&lt;/code&gt; 
+per debug.&lt;/p&gt;
+
+&lt;p&gt;La proprietà CSS è &lt;code&gt;background-color&lt;/code&gt;.&lt;/p&gt;
+
+&lt;p&gt;Il tag HTML &lt;code&gt;&amp;lt;div&amp;gt;&lt;/code&gt; 
+crea un contenitore.&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Usa la funzione <code>console.log()</code> per debug.</p>
+                            <p>La proprietà CSS è <code>background-color</code>.</p>
+                            <p>Il tag HTML <code>&lt;div&gt;</code> crea un contenitore.</p>
+                        </div>
+                    </div>
+
+                    <div class="example-item">
+                        <h3>Pre - Testo Preformattato</h3>
+                        <pre><code>&lt;pre&gt;
+function saluta() {
+    console.log("Ciao Mondo!");
+    return "Hello World!";
+}
+&lt;/pre&gt;
+
+&lt;pre&gt;
+Nome      Età   Città
+Mario     25    Roma
+Luigi     30    Milano
+&lt;/pre&gt;</code></pre>
+                        <div class="live-demo">
+                            <pre style="background: #f4f4f4; padding: 10px; border-radius: 5px;">
+function saluta() {
+    console.log("Ciao Mondo!");
+    return "Hello World!";
+}
+                            </pre>
+                        </div>
+                        <p class="explanation">Mantiene <strong>spazi, tabulazioni e interruzioni linea esattamente come scritti</strong>. Essenziale per codice e testo formattato.</p>
+                    </div>
+                </div>
+
+                <div class="formatting-examples">
+                    <div class="example-item">
+                        <h3>Kbd - Input Tastiera</h3>
+                        <pre><code>&lt;p&gt;Premi &lt;kbd&gt;Ctrl + C&lt;/kbd&gt; per copiare.&lt;/p&gt;
+&lt;p&gt;Usa &lt;kbd&gt;F5&lt;/kbd&gt; per aggiornare la pagina.&lt;/p&gt;
+&lt;p&gt;Combinazione: &lt;kbd&gt;Ctrl&lt;/kbd&gt; + &lt;kbd&gt;Alt&lt;/kbd&gt; + &lt;kbd&gt;Delete&lt;/kbd&gt;&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Premi <kbd>Ctrl + C</kbd> per copiare.</p>
+                            <p>Usa <kbd>F5</kbd> per aggiornare la pagina.</p>
+                            <p>Combinazione: <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Delete</kbd></p>
+                        </div>
+                    </div>
+
+                    <div class="example-item">
+                        <h3>Samp - Output Programma</h3>
+                        <pre><code>&lt;p&gt;Il programma ha restituito: 
+&lt;samp&gt;Operazione completata con successo&lt;/samp&gt;&lt;/p&gt;
+
+&lt;p&gt;Errore: &lt;samp&gt;File non trovato&lt;/samp&gt;&lt;/p&gt;
+
+&lt;p&gt;Risultato: &lt;samp&gt;42&lt;/samp&gt;&lt;/p&gt;</code></pre>
+                        <div class="live-demo">
+                            <p>Il programma ha restituito: <samp>Operazione completata con successo</samp></p>
+                            <p>Errore: <samp>File non trovato</samp></p>
+                            <p>Risultato: <samp>42</samp></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-example">
+                    <h3>Esempio Combinato Codice:</h3>
+                    <pre><code>&lt;pre&gt;&lt;code&gt;
+// Esempio di funzione JavaScript
+function calcolaArea(raggio) {
+    return Math.PI * raggio * raggio;
+}
+
+// Test della funzione
+const risultato = calcolaArea(5);
+console.log(risultato); // Output: 78.53981633974483
+&lt;/code&gt;&lt;/pre&gt;
+
+&lt;p&gt;Per eseguire il codice, premi &lt;kbd&gt;F12&lt;/kbd&gt; 
+e cerca &lt;samp&gt;78.53981633974483&lt;/samp&gt; nella console.&lt;/p&gt;</code></pre>
+                    <p class="explanation">La combinazione <code>&lt;pre&gt;&lt;code&gt;...&lt;/code&gt;&lt;/pre&gt;</code> è lo <strong>standard per visualizzare blocchi di codice</strong> preservando indentazione e formattazione.</p>
+                </div>
+            </section>
+
+            <!-- Lists Introduction -->
+            <section class="concept-section">
+                <h2>Introduzione alle Liste HTML</h2>
+                
+                <div class="definition">
+                    <p>Le liste sono strumenti fondamentali per organizzare informazioni in modo strutturato. HTML offre tre tipi principali di liste, ognuna con uno scopo specifico.</p>
+                </div>
+
+                <div class="lists-overview">
+                    <div class="list-type">
+                        <h3>📋 Unordered Lists (Liste Non Ordinate)</h3>
+                        <p>Per elementi <strong>senza un ordine specifico</strong></p>
+                        <ul>
+                            <li>Lista della spesa</li>
+                            <li>Elenco caratteristiche</li>
+                            <li>Punti chiave</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="list-type">
+                        <h3>🔢 Ordered Lists (Liste Ordinate)</h3>
+                        <p>Per elementi <strong>con una sequenza precisa</strong></p>
+                        <ol>
+                            <li>Istruzioni passo-passo</li>
+                            <li>Classifiche</li>
+                            <li>Procedure</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="list-type">
+                        <h3>📖 Definition Lists (Liste di Definizione)</h3>
+                        <p>Per <strong>termini e descrizioni</strong></p>
+                        <dl>
+                            <dt>HTML</dt>
+                            <dd>Linguaggio di markup per il web</dd>
+                            <dt>CSS</dt>
+                            <dd>Linguaggio per lo styling</dd>
+                        </dl>
+                    </div>
+                </div>
+                
+                <p class="explanation">Le liste non sono solo per elenchi semplici! Possono essere annidate, stilizzate con CSS e usate per menu di navigazione, strutture complesse e molto altro.</p>
+            </section>
+
+            <!-- Aggiungi questa sezione alla fine del capitolo 2, prima del footer -->
+
+<!-- Tables -->
+<section class="concept-section">
+    <h2>Tabelle HTML</h2>
+    
+    <div class="definition">
+        <p>Le tabelle HTML sono utilizzate per visualizzare dati in <strong>righe e colonne</strong>. Sono ideali per presentare informazioni strutturate come dati finanziari, calendari, liste comparative e qualsiasi contenuto che richieda una organizzazione tabellare.</p>
+    </div>
+
+    <!-- Basic Table Structure -->
+    <div class="code-example">
+        <h3>Struttura Base di una Tabella</h3>
+        <pre><code>&lt;table&gt;
+    &lt;tr&gt;                      &lt;!-- Table Row - Riga --&gt;
+        &lt;td&gt;Dato 1&lt;/td&gt;       &lt;!-- Table Data - Cella --&gt;
+        &lt;td&gt;Dato 2&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Dato 3&lt;/td&gt;
+        &lt;td&gt;Dato 4&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        
+        <div class="live-demo">
+            <table style="border: 1px solid #ccc; border-collapse: collapse; width: 100%;">
+                <tr>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Dato 1</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Dato 2</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Dato 3</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Dato 4</td>
+                </tr>
+            </table>
+        </div>
+        <p class="explanation">Una tabella base richiede tre elementi: <code>&lt;table&gt;</code> (contenitore principale), <code>&lt;tr&gt;</code> (righe), e <code>&lt;td&gt;</code> (celle di dati).</p>
+    </div>
+
+    <!-- Table Headers -->
+    <div class="code-example">
+        <h3>Intestazioni di Tabella con &lt;th&gt;</h3>
+        <pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Prodotto&lt;/th&gt;      &lt;!-- Table Header - Intestazione --&gt;
+        &lt;th&gt;Prezzo&lt;/th&gt;
+        &lt;th&gt;Disponibilità&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;iPhone 15&lt;/td&gt;
+        &lt;td&gt;€999&lt;/td&gt;
+        &lt;td&gt;In magazzino&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Samsung Galaxy&lt;/td&gt;
+        &lt;td&gt;€899&lt;/td&gt;
+        &lt;td&gt;Esaurito&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        
+        <div class="live-demo">
+            <table style="border: 1px solid #ccc; border-collapse: collapse; width: 100%;">
+                <tr>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2; font-weight: bold;">Prodotto</th>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2; font-weight: bold;">Prezzo</th>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2; font-weight: bold;">Disponibilità</th>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ccc; padding: 8px;">iPhone 15</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">€999</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">In magazzino</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Samsung Galaxy</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">€899</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Esaurito</td>
+                </tr>
+            </table>
+        </div>
+        <p class="explanation">Il tag <code>&lt;th&gt;</code> crea <strong>celle di intestazione</strong> che sono automaticamente in grassetto e centrate. Migliora l'accessibilità e la leggibilità della tabella.</p>
+    </div>
+
+    <!-- Merging Cells -->
+    <div class="code-example">
+        <h3>Unione di Celle con colspan e rowspan</h3>
+        <pre><code>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th rowspan="2"&gt;Dipartimento&lt;/th&gt;   &lt;!-- Span su 2 righe --&gt;
+        &lt;th colspan="2"&gt;Statistiche 2024&lt;/th&gt; &lt;!-- Span su 2 colonne --&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;!-- La prima cella è occupata dal rowspan sopra --&gt;
+        &lt;th&gt;Vendite&lt;/th&gt;
+        &lt;th&gt;Crescita&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Marketing&lt;/td&gt;
+        &lt;td&gt;€150,000&lt;/td&gt;
+        &lt;td&gt;+15%&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Vendite&lt;/td&gt;
+        &lt;td&gt;€300,000&lt;/td&gt;
+        &lt;td&gt;+25%&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        
+        <div class="live-demo">
+            <table style="border: 1px solid #ccc; border-collapse: collapse; width: 100%;">
+                <tr>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2;" rowspan="2">Dipartimento</th>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2;" colspan="2">Statistiche 2024</th>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2;">Vendite</th>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2;">Crescita</th>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Marketing</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">€150,000</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">+15%</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Vendite</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">€300,000</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">+25%</td>
+                </tr>
+            </table>
+        </div>
+        <p class="explanation">
+            <strong>colspan</strong> unisce celle orizzontalmente (attraverso colonne)<br>
+            <strong>rowspan</strong> unisce celle verticalmente (attraverso righe)<br>
+            Essenziale per creare intestazioni complesse e layout tabellari avanzati.
+        </p>
+    </div>
+
+    <!-- Table Caption -->
+    <div class="code-example">
+        <h3>Titolo della Tabella con &lt;caption&gt;</h3>
+        <pre><code>&lt;table&gt;
+    &lt;caption&gt;Prezzi Prodotti Tecnologici 2024&lt;/caption&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Categoria&lt;/th&gt;
+        &lt;th&gt;Prodotto&lt;/th&gt;
+        &lt;th&gt;Prezzo&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td rowspan="2"&gt;Smartphone&lt;/td&gt;
+        &lt;td&gt;iPhone 15&lt;/td&gt;
+        &lt;td&gt;€999&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Samsung S24&lt;/td&gt;
+        &lt;td&gt;€899&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        
+        <div class="live-demo">
+            <table style="border: 1px solid #ccc; border-collapse: collapse; width: 100%; margin-top: 20px;">
+                <caption style="font-weight: bold; margin-bottom: 10px; font-size: 1.1em;">Prezzi Prodotti Tecnologici 2024</caption>
+                <tr>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2;">Categoria</th>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2;">Prodotto</th>
+                    <th style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2;">Prezzo</th>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ccc; padding: 8px;" rowspan="2">Smartphone</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">iPhone 15</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">€999</td>
+                </tr>
+                <tr>
+                    <td style="border: 1px solid #ccc; padding: 8px;">Samsung S24</td>
+                    <td style="border: 1px solid #ccc; padding: 8px;">€899</td>
+                </tr>
+            </table>
+        </div>
+        <p class="explanation">Il tag <code>&lt;caption&gt;</code> fornisce un <strong>titolo descrittivo</strong> per la tabella. Deve essere posizionato immediatamente dopo il tag <code>&lt;table&gt;</code> di apertura. Migliora l'accessibilità e la comprensione dei dati.</p>
+    </div>
+
+    <!-- Semantic Table Structure -->
+    <div class="code-example">
+        <h3>Struttura Semantica Avanzata</h3>
+        <pre><code>&lt;table&gt;
+    &lt;caption&gt;Riepilogo Vendite Trimestrali&lt;/caption&gt;
+    &lt;thead&gt;                                   &lt;!-- Intestazione --&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Trimestre&lt;/th&gt;
+            &lt;th&gt;Vendite&lt;/th&gt;
+            &lt;th&gt;Obiettivo&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;                                   &lt;!-- Corpo dati --&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Q1&lt;/td&gt;
+            &lt;td&gt;€150,000&lt;/td&gt;
+            &lt;td&gt;€140,000&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Q2&lt;/td&gt;
+            &lt;td&gt;€180,000&lt;/td&gt;
+            &lt;td&gt;€160,000&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+    &lt;tfoot&gt;                                   &lt;!-- Footer --&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Totale&lt;/td&gt;
+            &lt;td&gt;€330,000&lt;/td&gt;
+            &lt;td&gt;€300,000&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+        
+        <div class="live-demo">
+            <table style="border: 1px solid #ccc; border-collapse: collapse; width: 100%;">
+                <caption style="font-weight: bold; margin-bottom: 10px;">Riepilogo Vendite Trimestrali</caption>
+                <thead>
+                    <tr>
+                        <th style="border: 1px solid #ccc; padding: 8px; background: #2c3e50; color: white;">Trimestre</th>
+                        <th style="border: 1px solid #ccc; padding: 8px; background: #2c3e50; color: white;">Vendite</th>
+                        <th style="border: 1px solid #ccc; padding: 8px; background: #2c3e50; color: white;">Obiettivo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="border: 1px solid #ccc; padding: 8px;">Q1</td>
+                        <td style="border: 1px solid #ccc; padding: 8px;">€150,000</td>
+                        <td style="border: 1px solid #ccc; padding: 8px;">€140,000</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #ccc; padding: 8px;">Q2</td>
+                        <td style="border: 1px solid #ccc; padding: 8px;">€180,000</td>
+                        <td style="border: 1px solid #ccc; padding: 8px;">€160,000</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2; font-weight: bold;">Totale</td>
+                        <td style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2; font-weight: bold;">€330,000</td>
+                        <td style="border: 1px solid #ccc; padding: 8px; background: #f2f2f2; font-weight: bold;">€300,000</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+        <p class="explanation">
+            <strong>Struttura semantica completa:</strong><br>
+            • <code>&lt;thead&gt;</code> - Intestazioni della tabella<br>
+            • <code>&lt;tbody&gt;</code> - Dati principali<br>
+            • <code>&lt;tfoot&gt;</code> - Riepiloghi e totali<br>
+            Migliora accessibilità, SEO e styling CSS.
+        </p>
+    </div>
+
+    <!-- Deprecated Attributes -->
+    <div class="code-example warning">
+        <h3>⚠️ Attributi Deprecati (Da Evitare)</h3>
+        <pre><code>&lt;!-- ESEMPIO DA NON SEGUIRE --&gt;
+&lt;table border="1" cellpadding="5" cellspacing="0" 
+       width="80%" bgcolor="#f0f0f0" align="center"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Prodotto&lt;/th&gt;
+        &lt;th&gt;Prezzo&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Prodotto A&lt;/td&gt;
+        &lt;td&gt;€100&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+        
+        <div class="live-demo">
+            <table border="1" cellpadding="5" cellspacing="0" width="80%" bgcolor="#f0f0f0" align="center" style="margin: 0 auto;">
+                <tr>
+                    <th>Prodotto</th>
+                    <th>Prezzo</th>
+                </tr>
+                <tr>
+                    <td>Prodotto A</td>
+                    <td>€100</td>
+                </tr>
+            </table>
+        </div>
+        <p class="explanation warning-text">
+            <strong>ATTENZIONE:</strong> Questi attributi sono <strong>DEPRECATI in HTML5</strong>:<br>
+            • <code>border</code>, <code>cellpadding</code>, <code>cellspacing</code><br>
+            • <code>width</code>, <code>height</code>, <code>align</code>, <code>bgcolor</code><br>
+            Usa invece CSS per lo styling delle tabelle!
+        </p>
+    </div>
+
+    <!-- Modern CSS Approach -->
+    <div class="code-example">
+        <h3>✅ Approccio Moderno con CSS</h3>
+        <pre><code>&lt;style&gt;
+.table-moderna {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+}
+.table-moderna th,
+.table-moderna td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+.table-moderna th {
+    background-color: #2c3e50;
+    color: white;
+    font-weight: bold;
+}
+.table-moderna tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+.table-moderna tr:hover {
+    background-color: #e8f4fd;
+}
+&lt;/style&gt;
+
+&lt;table class="table-moderna"&gt;
+    &lt;!-- contenuto tabella --&gt;
+&lt;/table&gt;</code></pre>
+        
+        <div class="live-demo">
+            <table class="table-moderna" style="width: 100%; border-collapse: collapse; margin: 20px 0; font-family: Arial, sans-serif;">
+                <thead>
+                    <tr>
+                        <th style="border: 1px solid #ddd; padding: 12px; background-color: #2c3e50; color: white; font-weight: bold;">Dipendente</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; background-color: #2c3e50; color: white; font-weight: bold;">Reparto</th>
+                        <th style="border: 1px solid #ddd; padding: 12px; background-color: #2c3e50; color: white; font-weight: bold;">Stipendio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #f8f9fa;">
+                        <td style="border: 1px solid #ddd; padding: 12px;">Mario Rossi</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">IT</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">€45,000</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid #ddd; padding: 12px;">Laura Bianchi</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">Marketing</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">€38,000</td>
+                    </tr>
+                    <tr style="background-color: #f8f9fa;">
+                        <td style="border: 1px solid #ddd; padding: 12px;">Giuseppe Verdi</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">Vendite</td>
+                        <td style="border: 1px solid #ddd; padding: 12px;">€42,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="explanation">
+            <strong>Best Practice Moderne:</strong><br>
+            • Usa CSS per tutto lo styling<br>
+            • <code>border-collapse: collapse</code> per bordi puliti<br>
+            • <code>:hover</code> e <code>:nth-child()</code> per interattività<br>
+            • Classi semantiche per riutilizzo
+        </p>
+    </div>
+
+    <!-- Table Accessibility -->
+    <div class="code-example">
+        <h3>Accessibilità delle Tabelle</h3>
+        <pre><code>&lt;table aria-describedby="table-summary"&gt;
+    &lt;caption&gt;Orario Corsi Universitari&lt;/caption&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th scope="col"&gt;Ora&lt;/th&gt;
+            &lt;th scope="col"&gt;Lunedì&lt;/th&gt;
+            &lt;th scope="col"&gt;Martedì&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;9:00-11:00&lt;/th&gt;
+            &lt;td&gt;Matematica&lt;/td&gt;
+            &lt;td&gt;Fisica&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;th scope="row"&gt;11:00-13:00&lt;/th&gt;
+            &lt;td&gt;Informatica&lt;/td&gt;
+            &lt;td&gt;Chimica&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;div id="table-summary" class="sr-only"&gt;
+    Orario settimanale dei corsi universitari con giorni e orari
+&lt;/div&gt;</code></pre>
+        
+        <p class="explanation">
+            <strong>Migliori Pratiche per l'Accessibilità:</strong><br>
+            • <code>scope="col"</code> per intestazioni di colonna<br>
+            • <code>scope="row"</code> per intestazioni di riga<br>
+            • <code>aria-describedby</code> per descrizioni aggiuntive<br>
+            • <code>&lt;caption&gt;</code> per titoli descrittivi<br>
+            • Struttura semantica con thead/tbody/tfoot
+        </p>
+    </div>
+</section>
+        </div>
+    </div>
+
+
+
+
+    <footer>
+        <p>Appunti Corso HTML - Capitolo 2: Formatting Text and Organizing Data</p>
+    </footer>
+</body>
+</html>
